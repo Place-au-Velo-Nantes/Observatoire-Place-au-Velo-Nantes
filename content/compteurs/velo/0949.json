@@ -1,6 +1,6 @@
 {
   "name": "Avenue de la Libération Piste vers Sud",
-  "description": "Comptage des vélos sur la piste bidirectionnelle en direction du sud (Rezé).",
+  "description": "Comptage des vélos sur la piste bidirectionnelle en direction du sud (Rezé). (Pas de données depuis 09/2026)",
   "idPdc": 949,
   "neighbor": 950,
   "coordinates": [
@@ -295,6 +295,38 @@
     {
       "month": "2025-12-01",
       "count": 7880
+    },
+    {
+      "month": "2026-01-01",
+      "count": 7493
+    },
+    {
+      "month": "2026-02-01",
+      "count": 6889
+    },
+    {
+      "month": "2026-03-01",
+      "count": 8908
+    },
+    {
+      "month": "2026-04-01",
+      "count": 10047
+    },
+    {
+      "month": "2026-05-01",
+      "count": 10079
+    },
+    {
+      "month": "2026-06-01",
+      "count": 11205
+    },
+    {
+      "month": "2026-07-01",
+      "count": 9806
+    },
+    {
+      "month": "2026-08-01",
+      "count": 2872
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "Pont Tabarly Bande vers Nord",
-  "description": "Comptage des vélos à l'entrée nord du pont sur la bande cyclable (il y a aussi un compteur sur le trottoir partagé).",
+  "description": "Comptage des vélos à l'entrée nord du pont sur la bande cyclable (il y a aussi un compteur sur le trottoir partagé). (Pas de données en 02-03/2026)",
   "idPdc": 727,
   "neighbor": 725,
   "coordinates": [
@@ -259,6 +259,42 @@
     {
       "month": "2025-12-01",
       "count": 12455
+    },
+    {
+      "month": "2026-01-01",
+      "count": 6803
+    },
+    {
+      "month": "2026-04-01",
+      "count": 9718
+    },
+    {
+      "month": "2026-05-01",
+      "count": 16812
+    },
+    {
+      "month": "2026-06-01",
+      "count": 18887
+    },
+    {
+      "month": "2026-07-01",
+      "count": 14786
+    },
+    {
+      "month": "2026-08-01",
+      "count": 4552
+    },
+    {
+      "month": "2026-09-01",
+      "count": 16884
+    },
+    {
+      "month": "2026-10-01",
+      "count": 17875
+    },
+    {
+      "month": "2026-11-01",
+      "count": 16699
     }
   ]
 }

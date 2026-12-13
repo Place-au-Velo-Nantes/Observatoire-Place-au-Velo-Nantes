@@ -112,7 +112,7 @@ async function iterateMonths(startMonth, startYear, endMonth, endYear) {
 }
 
 // pour demander sur 1 mois avec le numéro du mois et l'année
-processFiles(12, 2025);
+//processFiles(1, 2026);
 
 // Appeler la fonction pour itérer de mois début, année début à mois fin, année fin
-// iterateMonths(8, 2025, 9, 2025).catch(console.error);
+iterateMonths(2, 2026, 11, 2026).catch(console.error);

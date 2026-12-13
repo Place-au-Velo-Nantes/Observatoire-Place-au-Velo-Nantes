@@ -1,6 +1,6 @@
 {
   "name": "Pont Anne de Bretagne vers Sud",
-  "description": "Comptage des vélos en entrée de la piste cyclable en allant vers le sud (île de Nantes). Absence de données depuis janvier 2025.",
+  "description": "Comptage des vélos en entrée de la piste cyclable en allant vers le sud (île de Nantes). (Pas de données depuis 01/2025)",
   "idPdc": 682,
   "neighbor": 683,
   "coordinates": [
@@ -535,54 +535,6 @@
     {
       "month": "2024-12-01",
       "count": 18965
-    },
-    {
-      "month": "2025-01-01",
-      "count": 787
-    },
-    {
-      "month": "2025-02-01",
-      "count": 0
-    },
-    {
-      "month": "2025-03-01",
-      "count": 0
-    },
-    {
-      "month": "2025-04-01",
-      "count": 0
-    },
-    {
-      "month": "2025-05-01",
-      "count": 0
-    },
-    {
-      "month": "2025-06-01",
-      "count": 0
-    },
-    {
-      "month": "2025-07-01",
-      "count": 0
-    },
-    {
-      "month": "2025-08-01",
-      "count": 0
-    },
-    {
-      "month": "2025-09-01",
-      "count": 0
-    },
-    {
-      "month": "2025-10-01",
-      "count": 0
-    },
-    {
-      "month": "2025-11-01",
-      "count": 0
-    },
-    {
-      "month": "2025-12-01",
-      "count": 0
     }
   ]
 }

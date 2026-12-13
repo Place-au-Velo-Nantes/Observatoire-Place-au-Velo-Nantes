@@ -1,6 +1,6 @@
 {
   "name": "Pont des 3 Continents vers Nord",
-  "description": "Comptage (probable) des vélos allant vers le nord (île de Nantes) via la bande cyclable (au lieu de la piste bidirectionnelle).",
+  "description": "Comptage (probable) des vélos allant vers le nord (île de Nantes) via la bande cyclable (au lieu de la piste bidirectionnelle). (Pas de données depuis 02/2026)",
   "idPdc": 977,
   "neighbor": 979,
   "coordinates": [
@@ -295,6 +295,10 @@
     {
       "month": "2025-12-01",
       "count": 1343
+    },
+    {
+      "month": "2026-01-01",
+      "count": 1613
     }
   ]
 }
