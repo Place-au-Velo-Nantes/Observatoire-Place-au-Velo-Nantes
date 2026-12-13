@@ -1534,7 +1534,7 @@
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "D",
-        "id": "sans-titre#106"
+        "id": "sans-titre#100"
       }
     },
     {
@@ -1560,13 +1560,13 @@
         "line": "E",
         "name": "Boulevard des Martyrs Nantais de la Résistance Nord",
         "status": "done",
-        "doneAt": "01/01/2000",
+        "doneAt": "01/01/2014",
         "type": "bilaterale",
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "C",
-        "id": "sans-titre#108"
+        "id": "sans-titre#102"
       }
     },
     {
@@ -1629,7 +1629,7 @@
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "E",
-        "id": "sans-titre#115"
+        "id": "sans-titre#109"
       }
     },
     {
@@ -1663,13 +1663,13 @@
         "line": "E",
         "name": "Rue du pont de pont-rousseau",
         "status": "done",
-        "doneAt": "01/01/2000",
+        "doneAt": "01/01/2013",
         "type": "bidirectionnelle",
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "C",
-        "id": "sans-titre#117"
+        "id": "sans-titre#111"
       }
     },
     {
@@ -1704,8 +1704,8 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#119"
+        "cycloscore": "E",
+        "id": "sans-titre#113"
       }
     },
     {
@@ -1735,7 +1735,7 @@
         "line": "E",
         "name": "Boulevard Guy Mollet Nord-1",
         "status": "done",
-        "doneAt": "01/01/2025",
+        "doneAt": "01/01/2008",
         "type": "bandes-cyclables",
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
@@ -1766,12 +1766,51 @@
         "line": "E",
         "name": "Boulevard Guy Mollet Nord-2",
         "status": "done",
-        "doneAt": "01/01/2025",
-        "type": "bandes-cyclables",
+        "doneAt": "01/01/2020",
+        "type": "bilaterale",
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "E"
+        "cycloscore": "C"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.591592598,
+            47.158289637
+          ],
+          [
+            -1.590249099,
+            47.156950126
+          ],
+          [
+            -1.590150191,
+            47.156384047
+          ],
+          [
+            -1.590298553,
+            47.155845985
+          ],
+          [
+            -1.59113927,
+            47.154949204
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "Rue René Mouchotte",
+        "status": "done",
+        "doneAt": "01/01/2017",
+        "type": "voie-verte",
+        "quality": "satisfactory",
+        "infrastructure": "aucune",
+        "link": "",
+        "cycloscore": "C"
       }
     },
     {
@@ -1803,10 +1842,10 @@
         "status": "done",
         "doneAt": "01/01/2016",
         "type": "voie-verte",
-        "quality": "satisfactory",
+        "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -1833,7 +1872,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1862,9 +1901,9 @@
         "doneAt": "01/01/2008",
         "type": "bandes-cyclables",
         "quality": "unsatisfactory",
-        "infrastructure": "structurante",
+        "infrastructure": "secondaire",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1901,108 +1940,9 @@
         "doneAt": "01/01/2000",
         "type": "aucun",
         "quality": "unsatisfactory",
-        "infrastructure": "structurante",
+        "infrastructure": "secondaire",
         "link": "",
         "cycloscore": "C"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.584059017,
-            47.169778262
-          ],
-          [
-            -1.584133692,
-            47.169900563
-          ],
-          [
-            -1.583948701,
-            47.17039899
-          ],
-          [
-            -1.583974158,
-            47.170449756
-          ],
-          [
-            -1.584030165,
-            47.170483215
-          ],
-          [
-            -1.584481611,
-            47.170587054
-          ],
-          [
-            -1.584530829,
-            47.170622821
-          ],
-          [
-            -1.584547801,
-            47.170685124
-          ],
-          [
-            -1.584459548,
-            47.170786655
-          ],
-          [
-            -1.583846871,
-            47.170663203
-          ],
-          [
-            -1.58366188,
-            47.170536289
-          ],
-          [
-            -1.583403122,
-            47.170459141
-          ],
-          [
-            -1.582563714,
-            47.170332844
-          ],
-          [
-            -1.582193988,
-            47.171243499
-          ],
-          [
-            -1.582145472,
-            47.171295179
-          ],
-          [
-            -1.582072494,
-            47.171306717
-          ],
-          [
-            -1.577325938,
-            47.171230974
-          ],
-          [
-            -1.576686881,
-            47.170501913
-          ],
-          [
-            -1.576560199,
-            47.170126808
-          ],
-          [
-            -1.576033766,
-            47.170017721
-          ]
-        ]
-      },
-      "properties": {
-        "line": "E",
-        "name": "Rue du moulin cassé",
-        "status": "done",
-        "doneAt": "01/01/2019",
-        "type": "voie-verte",
-        "quality": "satisfactory",
-        "infrastructure": "structurante",
-        "link": "",
-        "cycloscore": ""
       }
     },
     {
@@ -2033,7 +1973,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2076,7 +2016,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2103,7 +2043,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2130,7 +2070,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2162,14 +2102,14 @@
       },
       "properties": {
         "line": "E",
-        "name": "Rue de l'aérorome",
+        "name": "Rue de l'aérodrome",
         "status": "done",
         "doneAt": "01/01/2020",
         "type": "bilaterale",
         "quality": "satisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -2196,7 +2136,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2291,81 +2231,6 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.556482273,
-            47.181275454
-          ],
-          [
-            -1.556013815,
-            47.181928128
-          ],
-          [
-            -1.555394687,
-            47.183250221
-          ],
-          [
-            -1.555040906,
-            47.183888724
-          ],
-          [
-            -1.554903445,
-            47.184070782
-          ],
-          [
-            -1.55436484,
-            47.184641105
-          ],
-          [
-            -1.554132215,
-            47.184875861
-          ],
-          [
-            -1.553723358,
-            47.18518727
-          ],
-          [
-            -1.553480158,
-            47.185503468
-          ],
-          [
-            -1.553109876,
-            47.185687295
-          ],
-          [
-            -1.55222527,
-            47.186960337
-          ],
-          [
-            -1.55136601,
-            47.18825889
-          ],
-          [
-            -1.551242648,
-            47.188577466
-          ],
-          [
-            -1.551182729,
-            47.188680463
-          ]
-        ]
-      },
-      "properties": {
-        "line": "E",
-        "name": "Rue de la commune de 1871",
-        "status": "done",
-        "doneAt": "01/01/2008",
-        "type": "bandes-cyclables",
-        "quality": "unsatisfactory",
-        "infrastructure": "structurante",
-        "link": "",
-        "cycloscore": "E"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
             -1.551182729,
             47.188682858
           ],
@@ -2417,41 +2282,6 @@
       "properties": {
         "line": "E",
         "name": "Avenue Louise Michel Est",
-        "status": "done",
-        "doneAt": "01/01/2000",
-        "type": "aucun",
-        "quality": "unsatisfactory",
-        "infrastructure": "structurante",
-        "link": "",
-        "cycloscore": "E"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            -1.571326942,
-            47.20284832
-          ],
-          [
-            -1.565223497,
-            47.203466924
-          ],
-          [
-            -1.564172904,
-            47.203582486
-          ],
-          [
-            -1.554405949,
-            47.20454688
-          ]
-        ]
-      },
-      "properties": {
-        "line": "E",
-        "name": "Boulevard de l'estuaire",
         "status": "done",
         "doneAt": "01/01/2000",
         "type": "aucun",
@@ -2536,6 +2366,306 @@
         "type": "bidirectionnelle",
         "quality": "satisfactory",
         "infrastructure": "magistrale",
+        "link": "",
+        "cycloscore": "C"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.556470385,
+            47.181281966
+          ],
+          [
+            -1.556104251,
+            47.181774594
+          ],
+          [
+            -1.556029529,
+            47.181924413
+          ],
+          [
+            -1.555564138,
+            47.182873856
+          ],
+          [
+            -1.55534106,
+            47.183335775
+          ],
+          [
+            -1.555101952,
+            47.183790296
+          ],
+          [
+            -1.554941302,
+            47.184028981
+          ],
+          [
+            -1.554758234,
+            47.184194029
+          ],
+          [
+            -1.554460735,
+            47.184512372
+          ],
+          [
+            -1.55414317,
+            47.184870395
+          ],
+          [
+            -1.553704183,
+            47.185207635
+          ],
+          [
+            -1.553608062,
+            47.18531271
+          ],
+          [
+            -1.553567377,
+            47.185383899
+          ],
+          [
+            -1.55348892,
+            47.185495621
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "Rue Victor Fortun",
+        "status": "done",
+        "doneAt": "01/01/2008",
+        "type": "bandes-cyclables",
+        "quality": "unsatisfactory",
+        "infrastructure": "structurante",
+        "link": "",
+        "cycloscore": "E"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.553480482,
+            47.185499128
+          ],
+          [
+            -1.553315831,
+            47.185575494
+          ],
+          [
+            -1.553217941,
+            47.185625205
+          ],
+          [
+            -1.553131476,
+            47.185687174
+          ],
+          [
+            -1.553062303,
+            47.185772649
+          ],
+          [
+            -1.552971121,
+            47.185904067
+          ],
+          [
+            -1.552781809,
+            47.186184744
+          ],
+          [
+            -1.552550626,
+            47.186524413
+          ],
+          [
+            -1.552252167,
+            47.186928712
+          ],
+          [
+            -1.551965105,
+            47.187337771
+          ],
+          [
+            -1.551665573,
+            47.187778774
+          ],
+          [
+            -1.551547666,
+            47.187960402
+          ],
+          [
+            -1.551418978,
+            47.188156359
+          ],
+          [
+            -1.551246001,
+            47.188590155
+          ],
+          [
+            -1.551182809,
+            47.188681386
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "Rue de la Commune de 1871",
+        "status": "done",
+        "doneAt": "01/01/2008",
+        "type": "bandes-cyclables",
+        "quality": "unsatisfactory",
+        "infrastructure": "magistrale",
+        "link": "",
+        "cycloscore": "E",
+        "id": "sans-titre#543"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.584459548,
+            47.170786655
+          ],
+          [
+            -1.583846871,
+            47.170663203
+          ],
+          [
+            -1.58366188,
+            47.170536289
+          ],
+          [
+            -1.583403122,
+            47.170459141
+          ],
+          [
+            -1.582563714,
+            47.170332844
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "Rue jean-baptiste clément",
+        "status": "done",
+        "doneAt": "01/01/2019",
+        "type": "voie-verte",
+        "quality": "unsatisfactory",
+        "infrastructure": "secondaire",
+        "link": "",
+        "cycloscore": "D"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.584059017,
+            47.169778262
+          ],
+          [
+            -1.584133692,
+            47.169900563
+          ],
+          [
+            -1.583948701,
+            47.17039899
+          ],
+          [
+            -1.583974158,
+            47.170449756
+          ],
+          [
+            -1.584030165,
+            47.170483215
+          ],
+          [
+            -1.584481611,
+            47.170587054
+          ],
+          [
+            -1.584530829,
+            47.170622821
+          ],
+          [
+            -1.584547801,
+            47.170685124
+          ],
+          [
+            -1.584459548,
+            47.170786655
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "pont clément canuts",
+        "status": "done",
+        "doneAt": "01/01/2019",
+        "type": "voie-verte",
+        "quality": "unsatisfactory",
+        "infrastructure": "secondaire",
+        "link": "",
+        "cycloscore": "C"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -1.582563714,
+            47.170332844
+          ],
+          [
+            -1.582193988,
+            47.171243499
+          ],
+          [
+            -1.582145472,
+            47.171295179
+          ],
+          [
+            -1.582072494,
+            47.171306717
+          ],
+          [
+            -1.577325938,
+            47.171230974
+          ],
+          [
+            -1.576686881,
+            47.170501913
+          ],
+          [
+            -1.576560199,
+            47.170126808
+          ],
+          [
+            -1.576033766,
+            47.170017721
+          ]
+        ]
+      },
+      "properties": {
+        "line": "E",
+        "name": "Rue du moulin cassé",
+        "status": "done",
+        "doneAt": "01/01/2019",
+        "type": "voie-verte",
+        "quality": "unsatisfactory",
+        "infrastructure": "secondaire",
         "link": "",
         "cycloscore": "C"
       }

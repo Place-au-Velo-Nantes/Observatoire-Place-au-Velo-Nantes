@@ -112,7 +112,7 @@ const fixStatus = (status, context, invalidValues) => {
 const fixQuality = (quality, context, invalidValues) => {
   if (quality === 'satisfaisant') return 'satisfactory';
   else if (quality === 'non satisfaisant' || quality === 'non satisafaisant') return 'unsatisfactory';
-  else if (quality !== null && quality !== '') {
+  else if (quality !== null && quality !== '' && quality !== undefined) {
     if (invalidValues && context) {
       invalidValues.push({
         name: context.name,
@@ -284,10 +284,16 @@ const processVoiesFiles = () => {
     fs.mkdirSync(outputDir, { recursive: true });
   }
 
-  // Read all JSON files from brut directory, excluding dangers.geojson and gvv-missing-info.geojson
+  // Read all JSON files from brut directory, excluding files that are handled separately or not used
+  const excludedFiles = new Set([
+    'dangers.geojson',
+    'gvv-missing-info.geojson',
+    // GeoVelo export: kept for a future "Hors GVV" layer, not part of the GVV network
+    'export geovelo 01-12-25 amg cyclable sur NM.geojson',
+  ]);
   const files = fs
     .readdirSync(brutDir)
-    .filter((file) => file.endsWith('.geojson') && file !== 'dangers.geojson' && file !== 'gvv-missing-info.geojson')
+    .filter((file) => file.endsWith('.geojson') && !excludedFiles.has(file))
     .sort();
 
   console.log(`Found ${files.length} files to process...`);
@@ -475,7 +481,7 @@ const outputInvalidValues = (invalidValues) => {
   // Output to markdown file
   const markdownPath = path.join(__dirname, '../invalid-values-report.md');
   let markdown = `# Invalid Values Report\n\n`;
-  markdown += `Generated: ${new Date().toISOString()}\n\n`;
+  // markdown += \`Generated: \${new Date().toISOString()}\n\n\`; // Commented out to avoid noise in git history
   markdown += `Total: ${invalidValues.length} invalid value(s)\n\n`;
   markdown += `## Issues\n\n`;
   invalidValues.forEach((item) => {

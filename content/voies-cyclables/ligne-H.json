@@ -117,7 +117,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -295,7 +295,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -366,7 +366,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -413,8 +413,8 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#95"
+        "cycloscore": "D",
+        "id": "sans-titre#90"
       }
     },
     {
@@ -457,8 +457,8 @@
         "quality": "satisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#97"
+        "cycloscore": "D",
+        "id": "sans-titre#92"
       }
     },
     {
@@ -493,8 +493,8 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#119"
+        "cycloscore": "E",
+        "id": "sans-titre#113"
       }
     },
     {
@@ -545,8 +545,8 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#184"
+        "cycloscore": "E",
+        "id": "sans-titre#176"
       }
     },
     {
@@ -573,7 +573,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -656,7 +656,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "B"
       }
     },
     {
@@ -759,7 +759,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "B"
       }
     },
     {
@@ -890,7 +890,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "B"
       }
     },
     {
@@ -1316,7 +1316,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -1400,7 +1400,7 @@
         "infrastructure": "aucune",
         "link": "",
         "cycloscore": "D",
-        "id": "sans-titre#315"
+        "id": "sans-titre#306"
       }
     },
     {
@@ -1459,8 +1459,8 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#316"
+        "cycloscore": "D",
+        "id": "sans-titre#307"
       }
     },
     {
@@ -1742,7 +1742,7 @@
         "status": "done",
         "doneAt": "01/01/2009",
         "type": "voie-verte",
-        "quality": "satisfactory",
+        "quality": "unsatisfactory",
         "infrastructure": "maillage",
         "link": "",
         "cycloscore": "B"
@@ -1918,7 +1918,7 @@
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "E",
-        "id": "sans-titre#509"
+        "id": "sans-titre#495"
       }
     }
   ]

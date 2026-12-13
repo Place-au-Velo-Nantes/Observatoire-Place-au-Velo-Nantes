@@ -7,6 +7,46 @@
         "type": "LineString",
         "coordinates": [
           [
+            -1.624190113,
+            47.261019081
+          ],
+          [
+            -1.625915624,
+            47.259114527
+          ],
+          [
+            -1.62571065,
+            47.25851001
+          ],
+          [
+            -1.624801303,
+            47.258221661
+          ],
+          [
+            -1.62461308,
+            47.258207468
+          ]
+        ]
+      },
+      "properties": {
+        "line": "I",
+        "name": "Voie verte A82",
+        "status": "done",
+        "doneAt": "01/01/2008",
+        "type": "voie-verte",
+        "quality": "unsatisfactory",
+        "infrastructure": "magistrale",
+        "link": "",
+        "cycloscore": "D",
+        "id": "sans-titre#5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             -1.624618936,
             47.258207602
           ],
@@ -101,8 +141,8 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "",
-        "id": "sans-titre#80"
+        "cycloscore": "C",
+        "id": "sans-titre#77"
       }
     },
     {
@@ -125,8 +165,8 @@
         "name": "Chemin de la Bastille La Montagne",
         "status": "done",
         "doneAt": "01/01/2000",
-        "type": "aucun",
-        "quality": "satisfactory",
+        "type": "voie-verte",
+        "quality": "unsatisfactory",
         "infrastructure": "maillage",
         "link": "",
         "cycloscore": "C"
@@ -177,19 +217,63 @@
         "type": "LineString",
         "coordinates": [
           [
-            -1.643944,
+            -1.64395201,
             47.217345
           ],
           [
-            -1.645981,
-            47.218173
+            -1.644673409,
+            47.217759
           ],
           [
-            -1.654221,
-            47.219572
+            -1.645335684,
+            47.218009568
           ],
           [
-            -1.655526209,
+            -1.646051664,
+            47.218211502
+          ],
+          [
+            -1.647196321,
+            47.218426606
+          ],
+          [
+            -1.647273755,
+            47.218533187
+          ],
+          [
+            -1.647527415,
+            47.218605762
+          ],
+          [
+            -1.647798432,
+            47.218514245
+          ],
+          [
+            -1.650041434,
+            47.218851035
+          ],
+          [
+            -1.652435806,
+            47.219245544
+          ],
+          [
+            -1.654029984,
+            47.219647921
+          ],
+          [
+            -1.654131403,
+            47.219722967
+          ],
+          [
+            -1.654215438,
+            47.2198539
+          ],
+          [
+            -1.654607183,
+            47.219826886
+          ],
+          [
+            -1.655534219,
             47.220077627
           ]
         ]
@@ -203,7 +287,7 @@
         "quality": "satisfactory",
         "infrastructure": "secondaire",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -599,7 +683,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -718,7 +802,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -745,7 +829,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -820,7 +904,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -855,7 +939,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -914,7 +998,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -985,7 +1069,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1032,7 +1116,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1239,7 +1323,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -1274,7 +1358,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -1313,7 +1397,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1379,12 +1463,12 @@
         "line": "I",
         "name": "rond point M75 basse indre",
         "status": "done",
-        "doneAt": "01/01/2016",
-        "type": "voie-verte",
-        "quality": "unsatisfactory",
+        "doneAt": "01/01/2025",
+        "type": "bidirectionnelle",
+        "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "B"
       }
     },
     {
@@ -1411,7 +1495,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -1550,7 +1634,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -1641,7 +1725,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1724,7 +1808,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1799,7 +1883,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -1918,7 +2002,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "E"
       }
     },
     {
@@ -2409,7 +2493,7 @@
         "quality": "satisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -3115,7 +3199,7 @@
         "quality": "satisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -3379,10 +3463,10 @@
         "status": "done",
         "doneAt": "01/01/2011",
         "type": "voie-verte",
-        "quality": "satisfactory",
+        "quality": "unsatisfactory",
         "infrastructure": "structurante",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -3561,7 +3645,7 @@
         "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "B"
       }
     },
     {
@@ -3812,7 +3896,7 @@
         "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -3873,7 +3957,7 @@
         "doneAt": "01/01/2025",
         "type": "bilaterale",
         "quality": "satisfactory",
-        "infrastructure": "maillage",
+        "infrastructure": "aucune",
         "link": "",
         "cycloscore": "B"
       }
@@ -3907,8 +3991,8 @@
         "status": "done",
         "doneAt": "01/01/2025",
         "type": "voie-verte",
-        "quality": "satisfactory",
-        "infrastructure": "maillage",
+        "quality": "unsatisfactory",
+        "infrastructure": "aucune",
         "link": "",
         "cycloscore": "B"
       }
@@ -3939,7 +4023,7 @@
         "doneAt": "01/01/2025",
         "type": "zone-de-rencontre",
         "quality": "unsatisfactory",
-        "infrastructure": "maillage",
+        "infrastructure": "aucune",
         "link": "",
         "cycloscore": "E"
       }
@@ -3989,10 +4073,10 @@
         "status": "done",
         "doneAt": "01/01/2025",
         "type": "voie-verte",
-        "quality": "satisfactory",
-        "infrastructure": "maillage",
+        "quality": "unsatisfactory",
+        "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "C"
       }
     },
     {
@@ -4113,9 +4197,9 @@
         "doneAt": "01/01/2009",
         "type": "bidirectionnelle",
         "quality": "satisfactory",
-        "infrastructure": "maillage",
+        "infrastructure": "aucune",
         "link": "",
-        "cycloscore": ""
+        "cycloscore": "D"
       }
     },
     {
@@ -4285,10 +4369,10 @@
         "status": "done",
         "doneAt": "01/01/2018",
         "type": "bilaterale",
-        "quality": "unsatisfactory",
+        "quality": "satisfactory",
         "infrastructure": "magistrale",
         "link": "",
-        "cycloscore": "E"
+        "cycloscore": "D"
       }
     },
     {
@@ -4360,7 +4444,7 @@
         "status": "done",
         "doneAt": "01/01/2018",
         "type": "voie-verte",
-        "quality": "satisfactory",
+        "quality": "unsatisfactory",
         "infrastructure": "magistrale",
         "link": "",
         "cycloscore": "D"

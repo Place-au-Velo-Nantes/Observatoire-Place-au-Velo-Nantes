@@ -227,8 +227,8 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "\u003e 3m non prioritaire",
         "calculated_length": 1505.147
       }
     },
@@ -273,11 +273,11 @@
         "status": "terminé",
         "type": "voie verte",
         "year": 2008,
-        "line": "D",
+        "line": "D,I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "2.6m de large",
         "calculated_length": 408.012
       }
     },
@@ -451,7 +451,7 @@
         "status": "terminé",
         "type": "bidirectionnelle",
         "year": 2013,
-        "line": "C,E,G",
+        "line": "C,E",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
@@ -826,7 +826,7 @@
         "line": "F",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 384.571
       }
@@ -972,7 +972,7 @@
         "line": "F",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 648.139
       }
@@ -1027,7 +1027,7 @@
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 294.569
       }
@@ -1223,11 +1223,15 @@
         "coordinates": [
           [-1.514980654, 47.218122444],
           [-1.514231527, 47.218274808],
-          [-1.513651161, 47.218402011],
-          [-1.512869849, 47.218645593],
-          [-1.512335214, 47.218823271],
-          [-1.510763984, 47.219335726],
-          [-1.510572587, 47.219476904]
+          [-1.513369546, 47.218469027],
+          [-1.512861627, 47.218638612],
+          [-1.512329047, 47.218810706],
+          [-1.511139775, 47.219191724],
+          [-1.510763461, 47.219333064],
+          [-1.510699385, 47.219370283],
+          [-1.51062893, 47.219422174],
+          [-1.510555025, 47.219492848],
+          [-1.510532341, 47.219522698]
         ]
       },
       "properties": {
@@ -1240,7 +1244,7 @@
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 368.848
+        "calculated_length": 375.19
       }
     },
     {
@@ -1366,7 +1370,7 @@
           [-1.549698567, 47.199339945],
           [-1.549713448, 47.197097342],
           [-1.54975115, 47.196824084],
-          [-1.549759995, 47.195591626]
+          [-1.549741429, 47.19566787]
         ]
       },
       "properties": {
@@ -1379,7 +1383,7 @@
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
-        "calculated_length": 679.135
+        "calculated_length": 670.66
       }
     },
     {
@@ -1404,7 +1408,7 @@
         "line": "C",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 409.327
       }
@@ -1433,41 +1437,9 @@
         "line": "C,G",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 215.567
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.561973355, 47.201630167],
-          [-1.562096384, 47.201644614],
-          [-1.562574827, 47.20164255],
-          [-1.562675072, 47.201648742],
-          [-1.562928723, 47.20171685],
-          [-1.563062383, 47.201765353],
-          [-1.563130732, 47.201834493],
-          [-1.563241115, 47.202006909],
-          [-1.563915004, 47.203509317],
-          [-1.563827448, 47.203664537],
-          [-1.564071251, 47.204246055],
-          [-1.564171096, 47.204331375]
-        ]
-      },
-      "properties": {
-        "name": "Rue Simone Veil",
-        "status": "terminé",
-        "type": "bidirectionnelle",
-        "year": 2024,
-        "line": "C,G",
-        "infrastructure": "magistrale",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 388.167
       }
     },
     {
@@ -1515,7 +1487,7 @@
         "type": "bande cyclable",
         "year": 2008,
         "line": "D",
-        "infrastructure": "magistrale",
+        "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
@@ -1728,36 +1700,9 @@
         "line": "G",
         "infrastructure": "maillage",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 965.239
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.63904872, 47.260163739],
-          [-1.640054555, 47.260344634],
-          [-1.640519034, 47.260391877],
-          [-1.642219474, 47.260682317],
-          [-1.642578789, 47.2607114],
-          [-1.643149079, 47.260675605],
-          [-1.64389166, 47.260796325]
-        ]
-      },
-      "properties": {
-        "name": "Avenue de la Bugallière Ouest",
-        "status": "terminé",
-        "type": "chaussidou",
-        "year": null,
-        "line": "D",
-        "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 375.486
       }
     },
     {
@@ -1789,8 +1734,8 @@
         "line": "C",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur mini 2.4m",
         "calculated_length": 1570.753
       }
     },
@@ -1839,55 +1784,11 @@
         "type": "bande cyclable",
         "year": 2020,
         "line": "D",
-        "infrastructure": "magistrale",
+        "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "coronapiste, projet en cours? pas d'image depuis 2023 ?",
         "calculated_length": 920.752
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.510571251, 47.219474818],
-          [-1.508724135, 47.219962295],
-          [-1.508084394, 47.220240649],
-          [-1.507224743, 47.220440926],
-          [-1.504405691, 47.220667543],
-          [-1.503161196, 47.221006993],
-          [-1.50254644, 47.221326078],
-          [-1.501556841, 47.221543323],
-          [-1.500997068, 47.221784329],
-          [-1.500093921, 47.221947646],
-          [-1.499569133, 47.222120761],
-          [-1.498211051, 47.222436133],
-          [-1.497321412, 47.222575303],
-          [-1.496651683, 47.22280612],
-          [-1.495722058, 47.223057306],
-          [-1.49445757, 47.223471416],
-          [-1.491701537, 47.224596807],
-          [-1.488208613, 47.225649897],
-          [-1.484218753, 47.227013933],
-          [-1.481002991, 47.229545088],
-          [-1.478370334, 47.23128386],
-          [-1.475896879, 47.232234844],
-          [-1.47514016, 47.232694991],
-          [-1.474835214, 47.233331522]
-        ]
-      },
-      "properties": {
-        "name": "Chemin de Halage de la loire",
-        "status": "à définir",
-        "type": "aucun",
-        "year": null,
-        "line": "B",
-        "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "A découper après le micro village, ça passe en voie verte après",
-        "calculated_length": 3198.843
       }
     },
     {
@@ -1926,8 +1827,8 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "perte de priorité",
         "calculated_length": 3177.954
       }
     },
@@ -2008,9 +1909,9 @@
         "name": "Via Rue George Sand",
         "status": "variante",
         "type": "aucun",
-        "year": null,
+        "year": 0,
         "line": "D",
-        "infrastructure": "secondaire",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
@@ -2028,7 +1929,7 @@
         ]
       },
       "properties": {
-        "name": "Place de la Duchesse Anne",
+        "name": "Place de la Duchesse Anne ouest",
         "status": "terminé",
         "type": "voie verte",
         "year": 2020,
@@ -2071,13 +1972,38 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.502404, 47.209995],
-          [-1.507983, 47.209849],
-          [-1.512017, 47.209062],
-          [-1.513905, 47.208275],
-          [-1.518626, 47.207517],
-          [-1.522706538, 47.205082756],
-          [-1.523551996, 47.204845079]
+          [-1.502288718, 47.210196907],
+          [-1.502409484, 47.210199492],
+          [-1.502499321, 47.210111037],
+          [-1.502596376, 47.210076506],
+          [-1.502817138, 47.210022366],
+          [-1.503481637, 47.209976681],
+          [-1.504566928, 47.209988241],
+          [-1.50555769, 47.210007634],
+          [-1.50673751, 47.20998647],
+          [-1.507286348, 47.209949237],
+          [-1.507953021, 47.209866761],
+          [-1.509925512, 47.209644938],
+          [-1.510222194, 47.209548044],
+          [-1.510826839, 47.209443961],
+          [-1.511030338, 47.209388323],
+          [-1.512009346, 47.209057012],
+          [-1.513095531, 47.208627303],
+          [-1.513987975, 47.208345261],
+          [-1.515124224, 47.208142069],
+          [-1.516105213, 47.208030211],
+          [-1.516960329, 47.20788757],
+          [-1.517791803, 47.207686602],
+          [-1.518219206, 47.207609186],
+          [-1.518402995, 47.207550987],
+          [-1.5185504, 47.207485635],
+          [-1.519509934, 47.207056518],
+          [-1.519995076, 47.20676127],
+          [-1.520410203, 47.206531658],
+          [-1.520720296, 47.206318836],
+          [-1.522221103, 47.205494218],
+          [-1.522890193, 47.205152037],
+          [-1.523687065, 47.204943243]
         ]
       },
       "properties": {
@@ -2089,8 +2015,8 @@
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "trace à revoir ?",
-        "calculated_length": 1756.143
+        "commentaire sur les données": "",
+        "calculated_length": 1774.616
       }
     },
     {
@@ -2199,13 +2125,13 @@
       },
       "properties": {
         "name": "Boulevard Emile Romanet",
-        "status": "en cours",
+        "status": "terminé",
         "type": "monodirectionnelle",
         "year": 2014,
         "line": "C",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "travaux en cours ne changeront pas fondamentalement l'aménagement. Mettre terminé ?",
         "calculated_length": 793.296
       }
@@ -2235,7 +2161,7 @@
         "line": "C",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 887.96
       }
@@ -2257,7 +2183,7 @@
         "line": "C",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 393.334
       }
@@ -2433,8 +2359,8 @@
         "line": "D,I",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur Ok mais perte priorité",
         "calculated_length": 894.833
       }
     },
@@ -2459,7 +2385,7 @@
         "line": "D",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 317.872
       }
@@ -2491,63 +2417,25 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.548912952, 47.201576034],
-          [-1.550287498, 47.201578732],
+          [-1.550280792, 47.201580852],
+          [-1.550286406, 47.201724945],
           [-1.55058417, 47.202082785],
-          [-1.552235441, 47.203112904],
-          [-1.551580256, 47.203851473]
+          [-1.551907991, 47.202900713],
+          [-1.55217927, 47.203073074],
+          [-1.552197539, 47.203106069]
         ]
       },
       "properties": {
         "name": "Rue du Scorff",
         "status": "terminé",
         "type": "voie verte",
-        "year": null,
+        "year": 2008,
         "line": "G",
-        "infrastructure": "magistrale",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 430.091
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.474825263, 47.233310363],
-          [-1.473155, 47.23583],
-          [-1.468134, 47.239997],
-          [-1.467233, 47.241162],
-          [-1.461267, 47.245037],
-          [-1.459079, 47.245998],
-          [-1.452127, 47.24865],
-          [-1.447406, 47.253776],
-          [-1.436248, 47.261612],
-          [-1.433115, 47.264786],
-          [-1.427364, 47.267669],
-          [-1.415133, 47.274046],
-          [-1.411228, 47.277104],
-          [-1.408525, 47.278763],
-          [-1.403847, 47.283072],
-          [-1.39977, 47.285401],
-          [-1.391015, 47.292184],
-          [-1.388161122, 47.293034688],
-          [-1.387210275, 47.293284775]
-        ]
-      },
-      "properties": {
-        "name": "Loire à vélo",
-        "status": "A définir",
-        "type": "voie verte",
-        "year": null,
-        "line": "B",
-        "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "inhomogène, à redécouper",
-        "calculated_length": 9535.688
+        "calculated_length": 229.168
       }
     },
     {
@@ -2575,11 +2463,11 @@
         "name": "Route de Thouaré",
         "status": "terminé",
         "type": "voie bus",
-        "year": null,
+        "year": 2013,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 3344.925
       }
@@ -2596,11 +2484,11 @@
       "properties": {
         "name": "Chemin de la Bastille La Montagne",
         "status": "terminé",
-        "type": "aucun",
+        "type": "voie verte",
         "year": 0,
         "line": "I",
         "infrastructure": "maillage",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 795.104
@@ -2647,11 +2535,11 @@
         "name": "Route de la Gare Vertou",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "F",
         "infrastructure": "secondaire",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 1577.725
       }
@@ -2661,7 +2549,7 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.485409, 47.212794],
+          [-1.485187183, 47.2126956],
           [-1.483143, 47.211792],
           [-1.480998, 47.213716],
           [-1.47941, 47.214241],
@@ -2681,7 +2569,7 @@
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 1721.344
+        "calculated_length": 1701.293
       }
     },
     {
@@ -2712,7 +2600,7 @@
         "line": "H",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 1976.148
       }
@@ -2722,10 +2610,21 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.643944, 47.217345],
-          [-1.645981, 47.218173],
-          [-1.654221, 47.219572],
-          [-1.655526209, 47.220077627]
+          [-1.64395201, 47.217345],
+          [-1.644673409, 47.217759],
+          [-1.645335684, 47.218009568],
+          [-1.646051664, 47.218211502],
+          [-1.647196321, 47.218426606],
+          [-1.647273755, 47.218533187],
+          [-1.647527415, 47.218605762],
+          [-1.647798432, 47.218514245],
+          [-1.650041434, 47.218851035],
+          [-1.652435806, 47.219245544],
+          [-1.654029984, 47.219647921],
+          [-1.654131403, 47.219722967],
+          [-1.654215438, 47.2198539],
+          [-1.654607183, 47.219826886],
+          [-1.655534219, 47.220077627]
         ]
       },
       "properties": {
@@ -2736,9 +2635,9 @@
         "line": "I",
         "infrastructure": "secondaire",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "travaux en cours ?",
-        "calculated_length": 936.619
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 2.4m",
+        "calculated_length": 956.365
       }
     },
     {
@@ -2815,48 +2714,13 @@
         "name": "Bd du prof Auvigne",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2014,
         "line": "F",
         "infrastructure": "secondaire",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 698.441
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.520191423, 47.257805356],
-          [-1.516035, 47.26301],
-          [-1.513632, 47.266563],
-          [-1.509598, 47.272533],
-          [-1.509577, 47.274988],
-          [-1.508933, 47.278948],
-          [-1.506015, 47.283286],
-          [-1.501208, 47.285673],
-          [-1.499148, 47.287303],
-          [-1.498934, 47.288555],
-          [-1.499148, 47.290185],
-          [-1.498522292, 47.291167056],
-          [-1.49773918, 47.291927574],
-          [-1.497396843, 47.29238513],
-          [-1.497278999, 47.292620306]
-        ]
-      },
-      "properties": {
-        "name": "Route de Carquefou",
-        "status": "terminé",
-        "type": "bidirectionnelle",
-        "year": null,
-        "line": "F",
-        "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 4388.539
       }
     },
     {
@@ -2881,8 +2745,8 @@
         "line": "F,H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "2.5m au mini",
         "calculated_length": 1178.511
       }
     },
@@ -2930,8 +2794,8 @@
         "line": "G,H",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur insufisante",
         "calculated_length": 770.082
       }
     },
@@ -2940,10 +2804,26 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.485409, 47.212794],
-          [-1.490902, 47.211569],
+          [-1.485192335, 47.212694742],
+          [-1.487482363, 47.212071222],
+          [-1.48847506, 47.211871598],
+          [-1.48882378, 47.211863506],
+          [-1.489151972, 47.211746649],
+          [-1.490088073, 47.211565344],
+          [-1.49050448, 47.211523816],
+          [-1.490740843, 47.211602992],
+          [-1.490863463, 47.211616121],
+          [-1.491122766, 47.211509382],
+          [-1.492400025, 47.211354881],
+          [-1.493886715, 47.211276979],
           [-1.496095, 47.21122],
-          [-1.502404, 47.209995]
+          [-1.497543235, 47.211124831],
+          [-1.498577598, 47.210964973],
+          [-1.498718179, 47.210981233],
+          [-1.49920147, 47.210817855],
+          [-1.500534596, 47.210468106],
+          [-1.502018283, 47.210113809],
+          [-1.50226402, 47.210204991]
         ]
       },
       "properties": {
@@ -2955,8 +2835,8 @@
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "trace à revoir ?",
-        "calculated_length": 1330.119
+        "commentaire sur les données": "",
+        "calculated_length": 1347.019
       }
     },
     {
@@ -2964,10 +2844,26 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.523561714, 47.204845079],
-          [-1.526565, 47.203931],
-          [-1.529526, 47.202386],
-          [-1.534032, 47.20049]
+          [-1.523713547, 47.204942042],
+          [-1.526285159, 47.204096105],
+          [-1.52693032, 47.203830409],
+          [-1.527284593, 47.203612242],
+          [-1.528654533, 47.202960566],
+          [-1.528843851, 47.20289924],
+          [-1.52925033, 47.202720139],
+          [-1.52971946, 47.202466323],
+          [-1.530031685, 47.202291964],
+          [-1.53045648, 47.201939732],
+          [-1.530605181, 47.201823313],
+          [-1.530844961, 47.201690391],
+          [-1.531172725, 47.201525621],
+          [-1.531470587, 47.201396301],
+          [-1.53194888, 47.201237667],
+          [-1.532760337, 47.201037657],
+          [-1.533094239, 47.200929629],
+          [-1.533397601, 47.20079766],
+          [-1.533724047, 47.200677661],
+          [-1.534069247, 47.200532178]
         ]
       },
       "properties": {
@@ -2979,8 +2875,8 @@
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "trace à revoir ?",
-        "calculated_length": 933.002
+        "commentaire sur les données": "",
+        "calculated_length": 933.448
       }
     },
     {
@@ -2988,9 +2884,14 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.534026687, 47.200489723],
-          [-1.535103, 47.199992],
-          [-1.540734158, 47.198562838],
+          [-1.534076349, 47.20053401],
+          [-1.534992927, 47.200161758],
+          [-1.534869703, 47.199972979],
+          [-1.535558486, 47.199757235],
+          [-1.536478148, 47.199507502],
+          [-1.539308609, 47.198875964],
+          [-1.540654869, 47.198480856],
+          [-1.541086545, 47.198238205],
           [-1.541263118, 47.197906544]
         ]
       },
@@ -2998,13 +2899,13 @@
         "name": "Cote St Sébastien",
         "status": "terminé",
         "type": "voie bus",
-        "year": null,
+        "year": 2022,
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
-        "calculated_length": 637.112
+        "commentaire sur les données": "chemin le long des arbres interdit (autorisé jusqu'en 2020)",
+        "calculated_length": 654.629
       }
     },
     {
@@ -3025,47 +2926,12 @@
         "status": "terminé",
         "type": "aucun",
         "year": 0,
-        "line": "G",
+        "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 267.656
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.544727972, 47.194677746],
-          [-1.545342912, 47.194862727],
-          [-1.545867456, 47.194892604],
-          [-1.546483406, 47.195461327],
-          [-1.547432506, 47.196127068],
-          [-1.548449242, 47.196743802],
-          [-1.549479144, 47.196753356],
-          [-1.549537655, 47.19708518],
-          [-1.549848466, 47.197101656],
-          [-1.549958815, 47.196742383],
-          [-1.552395402, 47.19664567],
-          [-1.55617452, 47.196598794],
-          [-1.556186967, 47.196182762],
-          [-1.557909, 47.196581],
-          [-1.5622, 47.196304]
-        ]
-      },
-      "properties": {
-        "name": "Rue Félix Eboué Rezé",
-        "status": "terminé",
-        "type": "voie verte",
-        "year": 2016,
-        "line": "A,C",
-        "infrastructure": "maillage",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 1537.424
       }
     },
     {
@@ -3114,12 +2980,12 @@
         "name": "bd Gustave Roch",
         "status": "terminé",
         "type": "bidirectionnelle",
-        "year": null,
+        "year": 2022,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "Coronapiste pérénisée visible en 2022 googlemaps",
         "calculated_length": 354.967
       }
     },
@@ -3141,7 +3007,7 @@
         "year": 2014,
         "line": "D",
         "infrastructure": "structurante",
-        "quality": "non satisfaisant",
+        "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 285.897
@@ -3216,7 +3082,7 @@
         "name": "Boulevard des Martyrs Nantais de la Résistance Nord",
         "status": "terminé",
         "type": "monodirectionnelle",
-        "year": null,
+        "year": 2014,
         "line": "E,G",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
@@ -3336,7 +3202,7 @@
         "name": "Pirmil",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -3390,7 +3256,7 @@
         "status": "terminé",
         "type": "bande cyclable",
         "year": 2008,
-        "line": "C,E,G",
+        "line": "C,E",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -3455,7 +3321,7 @@
         "name": "Rue du pont de pont-rousseau",
         "status": "terminé",
         "type": "bidirectionnelle",
-        "year": null,
+        "year": 2013,
         "line": "C,E",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
@@ -3489,7 +3355,7 @@
         "line": "G",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 552.618
       }
@@ -3513,7 +3379,7 @@
         "line": "E,H",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 270.763
       }
@@ -3548,7 +3414,7 @@
         "line": "D",
         "infrastructure": "secondaire",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "itinéraire bis",
         "calculated_length": 474.967
       }
@@ -3672,7 +3538,7 @@
         "name": "Boulevard Guy Mollet Nord",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": 2025,
+        "year": 2008,
         "line": "E",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -3694,12 +3560,12 @@
       "properties": {
         "name": "Boulevard Guy Mollet Nord",
         "status": "terminé",
-        "type": "bande cyclable",
-        "year": 2025,
+        "type": "monodirectionnelle",
+        "year": 2020,
         "line": "E",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 312.448
       }
@@ -3730,8 +3596,8 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "Date à confirmer",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "Date à confirmer, largeur 2.8",
         "calculated_length": 1232.161
       }
     },
@@ -3768,8 +3634,17 @@
         "type": "LineString",
         "coordinates": [
           [-1.471243032, 47.225243646],
-          [-1.480603, 47.214485],
-          [-1.485409, 47.212794]
+          [-1.471642739, 47.224537371],
+          [-1.472597841, 47.223592876],
+          [-1.473806494, 47.222041367],
+          [-1.478990595, 47.216201452],
+          [-1.48072541, 47.214550825],
+          [-1.48224916, 47.213756818],
+          [-1.484170628, 47.21312238],
+          [-1.484539845, 47.213023378],
+          [-1.485100162, 47.212934971],
+          [-1.485196379, 47.212839942],
+          [-1.485187296, 47.212699876]
         ]
       },
       "properties": {
@@ -3782,7 +3657,7 @@
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 1800.157
+        "calculated_length": 1800.513
       }
     },
     {
@@ -3803,7 +3678,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "Initialement annoncée en bidir mais ",
         "calculated_length": 592.951
       }
@@ -3919,7 +3794,7 @@
         "name": "Rue Henri IV Sud",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2020,
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -3960,7 +3835,7 @@
         ]
       },
       "properties": {
-        "name": "Boulevard Bénoni Goullin",
+        "name": "Boulevard Bénoni Goullin Est",
         "status": "reporté",
         "type": "bande cyclable",
         "year": 2015,
@@ -4039,28 +3914,6 @@
         "cycloscore(optionnel)": "",
         "commentaire sur les données": "travaux en cours",
         "calculated_length": 586.886
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.561972822, 47.201616265],
-          [-1.550287498, 47.201578732]
-        ]
-      },
-      "properties": {
-        "name": "Nouveau CHU",
-        "status": "reporté",
-        "type": "",
-        "year": null,
-        "line": null,
-        "infrastructure": "magistrale",
-        "quality": "",
-        "cycloscore(optionnel)": null,
-        "commentaire sur les données": null,
-        "calculated_length": 885.4
       }
     },
     {
@@ -4260,7 +4113,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 670.347
       }
@@ -4288,7 +4141,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 151.813
       }
@@ -4349,14 +4202,14 @@
         ]
       },
       "properties": {
-        "name": "Place de la Duchesse Anne",
+        "name": "Place de la Duchesse Anne est",
         "status": "terminé",
         "type": "voie verte",
         "year": 2018,
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 26.036
       }
@@ -4384,8 +4237,8 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "en faisant l'hypothèse du fréquentation faible",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur \u003c 3m",
         "calculated_length": 294.094
       }
     },
@@ -4451,7 +4304,7 @@
         ]
       },
       "properties": {
-        "name": "Route de Vannes",
+        "name": "Route de Vannes americains-massacre",
         "status": "Terminé",
         "type": "Aucun",
         "year": 0,
@@ -4607,7 +4460,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 338.339
       }
@@ -4717,8 +4570,8 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur mini 1.2m",
         "calculated_length": 314.881
       }
     },
@@ -4768,64 +4621,12 @@
         "status": "terminé",
         "type": "zone de rencontre",
         "year": 2019,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 31.946
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.548113519, 47.191653653],
-          [-1.548356047, 47.191670958],
-          [-1.548504393, 47.191650906],
-          [-1.548653952, 47.191620691],
-          [-1.548816849, 47.191571248],
-          [-1.5489023, 47.1915514],
-          [-1.5489464, 47.1915455],
-          [-1.5490075, 47.1915231],
-          [-1.549148, 47.1914744],
-          [-1.5492614, 47.191424],
-          [-1.5493757, 47.1913673],
-          [-1.5494997, 47.191296],
-          [-1.5496325, 47.1912071],
-          [-1.5497224, 47.1911314],
-          [-1.5500205, 47.1908892],
-          [-1.550158, 47.1907502],
-          [-1.5501726, 47.1907354],
-          [-1.5501931, 47.1907122],
-          [-1.5502863, 47.1906069],
-          [-1.5503593, 47.190517],
-          [-1.5503748, 47.1904979],
-          [-1.5503882, 47.1904818],
-          [-1.5505162, 47.1903354],
-          [-1.5507709, 47.1899697],
-          [-1.5509697, 47.1894362],
-          [-1.5510011, 47.1893331],
-          [-1.5510324, 47.1892526],
-          [-1.5510744, 47.1891183],
-          [-1.5511128, 47.1890153],
-          [-1.5511555, 47.1888541],
-          [-1.5511692, 47.1887775],
-          [-1.551183918, 47.188679315]
-        ]
-      },
-      "properties": {
-        "name": "Avenue de la Libération",
-        "status": "terminé",
-        "type": "Aucun",
-        "year": 0,
-        "line": "",
-        "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
-        "calculated_length": 440.245
       }
     },
     {
@@ -4844,10 +4645,10 @@
         "status": "terminé",
         "type": "voie verte",
         "year": 2020,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 14.661
       }
@@ -4869,7 +4670,7 @@
         "status": "terminé",
         "type": "Aucun",
         "year": 0,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -4897,7 +4698,7 @@
         "status": "terminé",
         "type": "Aucun",
         "year": 0,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
@@ -4982,7 +4783,7 @@
         "status": "terminé",
         "type": "voie verte",
         "year": 2019,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
@@ -5046,7 +4847,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 764.465
       }
@@ -5076,7 +4877,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 203.169
       }
@@ -5111,7 +4912,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 255.862
       }
@@ -5141,7 +4942,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 114.63
       }
@@ -5173,7 +4974,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 141.915
       }
@@ -5229,7 +5030,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 1253.701
       }
@@ -5256,7 +5057,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 48.579
       }
@@ -5346,7 +5147,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 452.375
       }
@@ -5396,7 +5197,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 1102.315
       }
@@ -5406,8 +5207,11 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.387233558, 47.293283471],
-          [-1.383318745, 47.294397697]
+          [-1.385253592, 47.293913572],
+          [-1.384146769, 47.294212438],
+          [-1.383660866, 47.294326588],
+          [-1.383472776, 47.294349091],
+          [-1.383294614, 47.294346905]
         ]
       },
       "properties": {
@@ -5420,7 +5224,7 @@
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
-        "calculated_length": 320.976
+        "calculated_length": 156.875
       }
     },
     {
@@ -5442,7 +5246,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 485.606
       }
@@ -5470,7 +5274,7 @@
         "line": "G,H",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 793.695
       }
@@ -5500,7 +5304,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 200.213
       }
@@ -5622,50 +5426,26 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.499092, 47.299095],
-          [-1.499908, 47.297902],
-          [-1.501152, 47.291324],
-          [-1.505015, 47.288471],
-          [-1.50922, 47.286404],
-          [-1.511624, 47.282765],
-          [-1.514113, 47.280436],
-          [-1.515229, 47.276913],
-          [-1.509577, 47.274988]
-        ]
-      },
-      "properties": {
-        "name": "Boulevard des européens Carquefou",
-        "status": "terminé",
-        "type": "bande cyclable",
-        "year": 0,
-        "line": "",
-        "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
-        "calculated_length": 3349.943
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.50922, 47.286404],
-          [-1.506015, 47.283286]
+          [-1.508597621, 47.286775391],
+          [-1.508645827, 47.286402854],
+          [-1.508918651, 47.286227123],
+          [-1.50885596, 47.286053422],
+          [-1.506461, 47.283715706],
+          [-1.505907818, 47.283593496],
+          [-1.505492933, 47.283293036]
         ]
       },
       "properties": {
         "name": "Rue de la Tourteliere Carquefou",
         "status": "terminé",
-        "type": "Aucun",
-        "year": 0,
+        "type": "voie verte",
+        "year": 2025,
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
-        "calculated_length": 423.027
+        "calculated_length": 496.537
       }
     },
     {
@@ -5752,23 +5532,24 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.552404328, 47.203164534],
-          [-1.55439, 47.201578],
-          [-1.556649, 47.199996],
-          [-1.556842, 47.199383]
+          [-1.551656299, 47.203699616],
+          [-1.552355773, 47.203131764],
+          [-1.553783372, 47.202033668],
+          [-1.553711322, 47.201726501],
+          [-1.553775438, 47.201646286]
         ]
       },
       "properties": {
         "name": "Boulevard Gustave Roche",
-        "status": "reporté",
+        "status": "terminé",
         "type": "bidirectionnelle",
         "year": 2020,
         "line": "",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
-        "commentaire sur les données": "",
-        "calculated_length": 546.954
+        "commentaire sur les données": "Vérifier la largeur pour le cycloscore",
+        "calculated_length": 290.271
       }
     },
     {
@@ -5778,7 +5559,7 @@
         "coordinates": [
           [-1.554664, 47.2053],
           [-1.554428, 47.204515],
-          [-1.553806, 47.202051]
+          [-1.553783454, 47.202032897]
         ]
       },
       "properties": {
@@ -5791,7 +5572,7 @@
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
-        "calculated_length": 367.044
+        "calculated_length": 369.32
       }
     },
     {
@@ -5822,8 +5603,12 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.549865, 47.195515],
-          [-1.550187, 47.194742],
+          [-1.549724199, 47.19554093],
+          [-1.549795834, 47.195521783],
+          [-1.549864837, 47.195487437],
+          [-1.549935813, 47.195321425],
+          [-1.549991, 47.195152284],
+          [-1.550210334, 47.194755213],
           [-1.551002, 47.193831],
           [-1.552183, 47.193247],
           [-1.553985, 47.192781],
@@ -5841,7 +5626,7 @@
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
-        "calculated_length": 592.902
+        "calculated_length": 601.885
       }
     },
     {
@@ -5883,7 +5668,7 @@
         "line": "H",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 218.973
       }
@@ -5893,8 +5678,13 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.382992, 47.294377],
-          [-1.375926, 47.288393]
+          [-1.38329859, 47.294343963],
+          [-1.383112453, 47.294254586],
+          [-1.379505112, 47.291310613],
+          [-1.376795218, 47.289106236],
+          [-1.376285286, 47.288718433],
+          [-1.375901731, 47.288377775],
+          [-1.37580393, 47.288311247]
         ]
       },
       "properties": {
@@ -5907,7 +5697,7 @@
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 853.387
+        "calculated_length": 878.874
       }
     },
     {
@@ -6370,7 +6160,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 91.971
       }
@@ -6470,7 +6260,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 420.759
       }
@@ -6559,7 +6349,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 691.592
       }
@@ -6596,7 +6386,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 648.485
       }
@@ -6640,7 +6430,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 344.044
       }
@@ -6670,7 +6460,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 339.605
       }
@@ -6760,7 +6550,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 220.926
       }
@@ -6872,7 +6662,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 216.514
       }
@@ -6936,7 +6726,7 @@
       },
       "properties": {
         "name": "Boulevard Winston Churchill 3",
-        "status": "En travaux",
+        "status": "en cours",
         "type": "bande cyclable",
         "year": 2026,
         "line": "",
@@ -7126,7 +6916,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 339.342
       }
@@ -7198,7 +6988,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 223.221
       }
@@ -7471,7 +7261,7 @@
         ]
       },
       "properties": {
-        "name": "Route de Vannes 2",
+        "name": "Route de Vannes periph N165",
         "status": "terminé",
         "type": "Aucun",
         "year": 0,
@@ -7582,15 +7372,15 @@
         ]
       },
       "properties": {
-        "name": "Route de Vannes",
+        "name": "Route de Vannes solay periph",
         "status": "terminé",
         "type": "monodirectionnelle",
         "year": 2025,
         "line": "",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 1.4m",
         "calculated_length": 473.437
       }
     },
@@ -7639,7 +7429,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 979.019
       }
@@ -7680,7 +7470,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 309.817
       }
@@ -7706,7 +7496,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 30.625
       }
@@ -7838,7 +7628,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 125.382
       }
@@ -8014,7 +7804,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 244.22
       }
@@ -8219,7 +8009,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 150.254
       }
@@ -8473,7 +8263,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 104.324
       }
@@ -8518,8 +8308,8 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur mini 2.5m",
         "calculated_length": 208.643
       }
     },
@@ -8540,7 +8330,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 24.796
       }
@@ -8574,7 +8364,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 151.727
       }
@@ -8598,7 +8388,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 86.83
       }
@@ -8628,7 +8418,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 131.886
       }
@@ -8661,7 +8451,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 273.134
       }
@@ -8688,7 +8478,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 152.026
       }
@@ -8755,8 +8545,8 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur ~2m",
         "calculated_length": 923.213
       }
     },
@@ -8779,7 +8569,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 92.789
       }
@@ -8804,7 +8594,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 63.326
       }
@@ -8842,7 +8632,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 390.95
       }
@@ -8870,12 +8660,12 @@
       "properties": {
         "name": "rond point M75 basse indre",
         "status": "terminé",
-        "type": "voie verte",
-        "year": 2016,
+        "type": "bidirectionnelle",
+        "year": 2025,
         "line": "I",
         "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 74.107
       }
@@ -8897,7 +8687,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 17.581
       }
@@ -8927,7 +8717,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 171.125
       }
@@ -8977,8 +8767,8 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur mini 2.5m",
         "calculated_length": 615.843
       }
     },
@@ -9015,7 +8805,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 250.724
       }
@@ -9051,7 +8841,7 @@
         "line": "I",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 179.156
       }
@@ -9085,7 +8875,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 154.551
       }
@@ -9425,7 +9215,7 @@
         "status": "terminé",
         "type": "Aucun",
         "year": 0,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
@@ -9457,7 +9247,7 @@
         "status": "terminé",
         "type": "Aucun",
         "year": 0,
-        "line": "",
+        "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
@@ -9505,7 +9295,7 @@
         "line": "I",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 549.442
       }
@@ -9643,7 +9433,7 @@
         "line": "I",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 1568.882
       }
@@ -9850,7 +9640,7 @@
         "line": "I",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 2802.92
       }
@@ -9925,7 +9715,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 2033.712
       }
@@ -9953,7 +9743,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 926.937
       }
@@ -9979,7 +9769,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 688.322
       }
@@ -10004,7 +9794,7 @@
         "line": "",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 689.88
       }
@@ -10028,8 +9818,8 @@
         "line": "D",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "impasse donc faible traffic",
         "calculated_length": 128.515
       }
     },
@@ -10109,9 +9899,9 @@
         "year": 2011,
         "line": "I",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "vérifier la fréquentation piéton",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "vérifier la fréquentation piéton, 2.8m de large",
         "calculated_length": 1184.398
       }
     },
@@ -10134,8 +9924,8 @@
         "line": "D",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "difficile à noter mais comme réservé aux vélos et bus, c'est pas si mal",
         "calculated_length": 246.971
       }
     },
@@ -10170,8 +9960,8 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "3m quasi prioritaire",
         "calculated_length": 200.317
       }
     },
@@ -10211,7 +10001,7 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 365.615
       }
@@ -10259,8 +10049,8 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "\u003e3m prioritaire sauf extremités",
         "calculated_length": 449.013
       }
     },
@@ -10396,8 +10186,8 @@
         "line": "H",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "3m non prioritaire",
         "calculated_length": 910.942
       }
     },
@@ -10456,8 +10246,8 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "largeur à confirmer",
         "calculated_length": 738.281
       }
     },
@@ -10534,7 +10324,7 @@
         "line": "I",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 1171.855
       }
@@ -10600,7 +10390,7 @@
         "line": "H,G",
         "infrastructure": "",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 329.877
       }
@@ -10633,57 +10423,6 @@
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 1606.079
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.619368591, 47.194667105],
-          [-1.620009646, 47.194573762],
-          [-1.623967082, 47.194582618],
-          [-1.627842306, 47.194756792],
-          [-1.630498106, 47.194987928],
-          [-1.631826006, 47.194970148],
-          [-1.636040175, 47.194438104],
-          [-1.638250612, 47.19432578],
-          [-1.639349043, 47.194518663],
-          [-1.644177111, 47.196285895],
-          [-1.653216025, 47.19975678],
-          [-1.660676324, 47.201231463],
-          [-1.667859015, 47.20111964],
-          [-1.675457179, 47.204451987],
-          [-1.678310632, 47.205556553],
-          [-1.684014351, 47.207174633],
-          [-1.689102132, 47.208644508],
-          [-1.690980474, 47.20894662],
-          [-1.699068837, 47.209483871],
-          [-1.700758406, 47.209471661],
-          [-1.703382991, 47.209791025],
-          [-1.704656199, 47.209775299],
-          [-1.707133168, 47.209523688],
-          [-1.708429526, 47.209728122],
-          [-1.710775285, 47.21050886],
-          [-1.711568243, 47.210167453],
-          [-1.712383539, 47.209606024],
-          [-1.712975466, 47.208741108],
-          [-1.713366361, 47.208422451],
-          [-1.721292502, 47.208637834],
-          [-1.725086164, 47.208974623]
-        ]
-      },
-      "properties": {
-        "name": "Magistrale Nantes Coueron",
-        "status": "terminé",
-        "type": "bidirectionnelle",
-        "year": 2025,
-        "line": "B",
-        "infrastructure": "magistrale",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 8559.012
       }
     },
     {
@@ -10844,44 +10583,9 @@
         "line": "B",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 408.795
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.730217643, 47.209797359],
-          [-1.731299236, 47.210305424],
-          [-1.73169045, 47.211212111],
-          [-1.732064405, 47.211262917],
-          [-1.734152009, 47.211143114],
-          [-1.736953793, 47.211064952],
-          [-1.740457462, 47.211737143],
-          [-1.742173578, 47.210578364],
-          [-1.743508309, 47.21001168],
-          [-1.748577396, 47.209415638],
-          [-1.748819028, 47.209220226],
-          [-1.749704541, 47.206961338],
-          [-1.749897602, 47.206698866],
-          [-1.751818824, 47.206031123],
-          [-1.751994295, 47.205698904]
-        ]
-      },
-      "properties": {
-        "name": "Coueron",
-        "status": "terminé",
-        "type": "aucun",
-        "year": 0,
-        "line": "B",
-        "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
-        "calculated_length": 2095.85
+        "calculated_length": 408.795
       }
     },
     {
@@ -10925,7 +10629,7 @@
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 713.937
       }
@@ -10950,8 +10654,8 @@
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur 1,75m, pas de priorité",
         "calculated_length": 1586.769
       }
     },
@@ -11003,8 +10707,8 @@
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur 3.5m",
         "calculated_length": 1195.867
       }
     },
@@ -11013,8 +10717,8 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.67389657, 47.17900141],
-          [-1.677379595, 47.179969902],
+          [-1.67741372, 47.17994573],
+          [-1.677375484, 47.180009024],
           [-1.67422528, 47.185286616],
           [-1.674362491, 47.185910684],
           [-1.675569806, 47.186337603],
@@ -11045,11 +10749,11 @@
         "type": "aucun",
         "year": 0,
         "line": "A",
-        "infrastructure": "magistrale",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "A découper pour le cycloscore (D dans les petites rues)",
-        "calculated_length": 2817.748
+        "calculated_length": 2536.083
       }
     },
     {
@@ -11074,7 +10778,7 @@
         "line": "A",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "date à confirmer",
         "calculated_length": 219.295
       }
@@ -11152,8 +10856,8 @@
         "year": 2025,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 2384.641
       }
@@ -11174,12 +10878,12 @@
         "name": "Route de Nantes",
         "status": "terminé",
         "type": "voie verte",
-        "year": 2008,
+        "year": 2021,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur 3m",
         "calculated_length": 582.934
       }
     },
@@ -11392,7 +11096,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 504.318
       }
@@ -11444,8 +11148,8 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "2.3m de large",
         "calculated_length": 953.576
       }
     },
@@ -11513,7 +11217,7 @@
         "type": "monodirectionnelle",
         "year": 2013,
         "line": "",
-        "infrastructure": "structurante",
+        "infrastructure": "secondaire",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
@@ -11889,7 +11593,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 291.601
       }
@@ -12030,7 +11734,7 @@
         "status": "terminé",
         "type": "bande cyclable",
         "year": 2010,
-        "line": "",
+        "line": "D",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -12044,7 +11748,7 @@
         "type": "LineString",
         "coordinates": [
           [-1.526851749, 47.206806399],
-          [-1.523566594, 47.204858365]
+          [-1.523706703, 47.204945028]
         ]
       },
       "properties": {
@@ -12052,12 +11756,12 @@
         "status": "terminé",
         "type": "bidirectionnelle",
         "year": 2025,
-        "line": "",
+        "line": "D",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
-        "calculated_length": 329.927
+        "calculated_length": 315.595
       }
     },
     {
@@ -12122,7 +11826,7 @@
         "status": "terminé",
         "type": "bande cyclable",
         "year": 2014,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -12147,7 +11851,7 @@
         "status": "terminé",
         "type": "bidirectionnelle",
         "year": 2017,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
@@ -12161,7 +11865,7 @@
         "type": "LineString",
         "coordinates": [
           [-1.554662782, 47.205290042],
-          [-1.547810749, 47.205983028]
+          [-1.550398672, 47.205712587]
         ]
       },
       "properties": {
@@ -12174,7 +11878,7 @@
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "monodir d'un coté et bidir de l'autre comme vincent gache",
-        "calculated_length": 524.821
+        "calculated_length": 326.463
       }
     },
     {
@@ -12192,7 +11896,7 @@
         "status": "terminé",
         "type": "bidirectionnelle",
         "year": 2014,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
@@ -12216,7 +11920,7 @@
         "status": "terminé",
         "type": "bande cyclable",
         "year": 2008,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -12239,7 +11943,7 @@
         "status": "terminé",
         "type": "voie bus",
         "year": 2013,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -12261,7 +11965,7 @@
         "status": "terminé",
         "type": "bande cyclable",
         "year": 2008,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
@@ -12287,7 +11991,7 @@
         "status": "terminé",
         "type": "monodirectionnelle",
         "year": 2013,
-        "line": "",
+        "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
@@ -12651,7 +12355,7 @@
         "year": 2016,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 1299.263
@@ -12789,9 +12493,9 @@
         "year": 2020,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 2.2m",
         "calculated_length": 431.791
       }
     },
@@ -12812,11 +12516,11 @@
         "status": "terminé",
         "type": "voie verte",
         "year": 2017,
-        "line": "",
-        "infrastructure": "structurante",
+        "line": "E",
+        "infrastructure": "",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "pourrait être un monodir mais de faible largeur. Présence de panneaux voie verte d'un coté avec la VV de largeur mini 3.2m. Exception à la note VV non-satisfaisant car présence de la PC de l'autre coté",
         "calculated_length": 423.021
       }
     },
@@ -12844,7 +12548,7 @@
         "type": "monodirectionnelle",
         "year": 2025,
         "line": "I",
-        "infrastructure": "maillage",
+        "infrastructure": "",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
@@ -12868,8 +12572,8 @@
         "type": "voie verte",
         "year": 2025,
         "line": "I",
-        "infrastructure": "maillage",
-        "quality": "satisfaisant",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 542.458
@@ -12891,7 +12595,7 @@
         "type": "zone de rencontre",
         "year": 2025,
         "line": "I",
-        "infrastructure": "maillage",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "zone de rencontre sans aménagement permettant le respect : non satisfaisant",
@@ -12919,10 +12623,10 @@
         "type": "voie verte",
         "year": 2025,
         "line": "I",
-        "infrastructure": "maillage",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur 3m sur OSM, chemin piéton d'un coté de la toure voie verte de l'autre",
         "calculated_length": 852.732
       }
     },
@@ -12965,10 +12669,10 @@
         "type": "bidirectionnelle",
         "year": 2009,
         "line": "I",
-        "infrastructure": "maillage",
+        "infrastructure": "",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "2.2m de large",
         "calculated_length": 1415.713
       }
     },
@@ -12989,7 +12693,7 @@
         "line": "",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 159.501
       }
@@ -13012,9 +12716,9 @@
         "year": 2016,
         "line": "E",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "largeur mini 3.4m",
         "calculated_length": 707.946
       }
     },
@@ -13035,7 +12739,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 515.42
       }
@@ -13056,9 +12760,9 @@
         "type": "bande cyclable",
         "year": 2008,
         "line": "E",
-        "infrastructure": "structurante",
+        "infrastructure": "secondaire",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 107.946
       }
@@ -13081,51 +12785,11 @@
         "type": "aucun",
         "year": 0,
         "line": "E",
-        "infrastructure": "structurante",
+        "infrastructure": "secondaire",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "Mériterait d'être en vélorue car pas de transit ici",
         "calculated_length": 355.662
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.584059017, 47.169778262],
-          [-1.584133692, 47.169900563],
-          [-1.583948701, 47.17039899],
-          [-1.583974158, 47.170449756],
-          [-1.584030165, 47.170483215],
-          [-1.584481611, 47.170587054],
-          [-1.584530829, 47.170622821],
-          [-1.584547801, 47.170685124],
-          [-1.584459548, 47.170786655],
-          [-1.583846871, 47.170663203],
-          [-1.58366188, 47.170536289],
-          [-1.583403122, 47.170459141],
-          [-1.582563714, 47.170332844],
-          [-1.582193988, 47.171243499],
-          [-1.582145472, 47.171295179],
-          [-1.582072494, 47.171306717],
-          [-1.577325938, 47.171230974],
-          [-1.576686881, 47.170501913],
-          [-1.576560199, 47.170126808],
-          [-1.576033766, 47.170017721]
-        ]
-      },
-      "properties": {
-        "name": "Rue du moulin cassé",
-        "status": "terminé",
-        "type": "voie verte",
-        "year": 2019,
-        "line": "E",
-        "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
-        "calculated_length": 956.58
       }
     },
     {
@@ -13146,7 +12810,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 94.869
       }
@@ -13172,7 +12836,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 658.55
       }
@@ -13194,7 +12858,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 104.525
       }
@@ -13216,7 +12880,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 45.82
       }
@@ -13234,15 +12898,15 @@
         ]
       },
       "properties": {
-        "name": "Rue de l'aérorome",
+        "name": "Rue de l'aérodrome",
         "status": "terminé",
         "type": "monodirectionnelle",
         "year": 2020,
         "line": "E",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "certaines zones mesurées à 1.5m",
         "calculated_length": 409.351
       }
     },
@@ -13263,7 +12927,7 @@
         "line": "E",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 27.403
       }
@@ -13318,40 +12982,6 @@
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 48.994
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.556482273, 47.181275454],
-          [-1.556013815, 47.181928128],
-          [-1.555394687, 47.183250221],
-          [-1.555040906, 47.183888724],
-          [-1.554903445, 47.184070782],
-          [-1.55436484, 47.184641105],
-          [-1.554132215, 47.184875861],
-          [-1.553723358, 47.18518727],
-          [-1.553480158, 47.185503468],
-          [-1.553109876, 47.185687295],
-          [-1.55222527, 47.186960337],
-          [-1.55136601, 47.18825889],
-          [-1.551242648, 47.188577466],
-          [-1.551182729, 47.188680463]
-        ]
-      },
-      "properties": {
-        "name": "Rue de la commune de 1871",
-        "status": "terminé",
-        "type": "bande cyclable",
-        "year": 2008,
-        "line": "E",
-        "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
-        "calculated_length": 925.432
       }
     },
     {
@@ -13424,30 +13054,6 @@
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 322.004
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [-1.571326942, 47.20284832],
-          [-1.565223497, 47.203466924],
-          [-1.564172904, 47.203582486],
-          [-1.554405949, 47.20454688]
-        ]
-      },
-      "properties": {
-        "name": "Boulevard de l'estuaire",
-        "status": "terminé",
-        "type": "aucun",
-        "year": 0,
-        "line": "E",
-        "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
-        "calculated_length": 1295.886
       }
     },
     {
@@ -13561,7 +13167,7 @@
         "year": 2009,
         "line": "H",
         "infrastructure": "maillage",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "B",
         "commentaire sur les données": "coupé à la circulation voiture donc je considère en voie verte (LMU)",
         "calculated_length": 852.563
@@ -13759,9 +13365,9 @@
         "year": 2018,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 2,2m",
         "calculated_length": 1047.452
       }
     },
@@ -13785,13 +13391,13 @@
       "properties": {
         "name": "Rue de pornic  2",
         "status": "terminé",
-        "type": "bidirectionnelle",
+        "type": "voie verte",
         "year": 2018,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 2,2m",
         "calculated_length": 430.674
       }
     },
@@ -13824,7 +13430,7 @@
         "year": 2018,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 216.782
@@ -13904,7 +13510,7 @@
         "year": 2018,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 695.874
@@ -13929,7 +13535,7 @@
         "name": "Rue de Nantes 3",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": 2018,
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
@@ -13953,12 +13559,12 @@
       "properties": {
         "name": "Rue de Nantes 4",
         "status": "terminé",
-        "type": "monodirectionnelle",
-        "year": 2018,
+        "type": "bande cyclable",
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
         "calculated_length": 130.498
       }
@@ -13978,13 +13584,13 @@
       "properties": {
         "name": "Rue de Nantes 5",
         "status": "terminé",
-        "type": "bande cyclable",
-        "year": 2018,
+        "type": "monodirectionnelle",
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 609.358
       }
     },
@@ -14005,13 +13611,13 @@
       "properties": {
         "name": "M751A 6",
         "status": "terminé",
-        "type": "aucun",
-        "year": 2018,
+        "type": "monodirectionnelle",
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 374.851
       }
     },
@@ -14035,12 +13641,12 @@
         "name": "M751A 5",
         "status": "terminé",
         "type": "monodirectionnelle",
-        "year": 2018,
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 634.425
       }
     },
@@ -14057,13 +13663,13 @@
       "properties": {
         "name": "M751A 4",
         "status": "terminé",
-        "type": "bande cyclable",
-        "year": 2018,
+        "type": "monodirectionnelle",
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 78.692
       }
     },
@@ -14083,12 +13689,12 @@
         "name": "M751A 3",
         "status": "terminé",
         "type": "monodirectionnelle",
-        "year": 2018,
+        "year": 2016,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 298.599
       }
     },
@@ -14116,7 +13722,7 @@
         "infrastructure": "structurante",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "D",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 1,4 m",
         "calculated_length": 2028.194
       }
     },
@@ -14200,7 +13806,7 @@
         "name": "Rue Salvador allende",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
@@ -14249,7 +13855,7 @@
         "name": "Rue Salvador allende 3",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
@@ -14304,7 +13910,7 @@
         "type": "aucun",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
@@ -14336,8 +13942,8 @@
         "type": "voie verte",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
-        "quality": "satisfaisant",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 1129.972
@@ -14365,7 +13971,7 @@
         "type": "aucun",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
@@ -14408,8 +14014,8 @@
         "type": "voie verte",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
-        "quality": "satisfaisant",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "",
         "calculated_length": 1109.431
@@ -14445,7 +14051,7 @@
         "type": "aucun",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
@@ -14478,7 +14084,7 @@
         "type": "aucun",
         "year": 0,
         "line": "A",
-        "infrastructure": "secondaire",
+        "infrastructure": "",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
@@ -14501,7 +14107,7 @@
         "name": "Rue des Pontreaux",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -14523,7 +14129,7 @@
         "name": "Pont Rue des Pontreaux",
         "status": "terminé",
         "type": "monodirectionnelle",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
@@ -14550,21 +14156,22 @@
           [-1.615608594, 47.176918048],
           [-1.617350394, 47.176934807],
           [-1.618331619, 47.176884059],
-          [-1.61998477, 47.176470822],
-          [-1.623835013, 47.175071595]
+          [-1.619173928, 47.17669345],
+          [-1.619430603, 47.176631964],
+          [-1.620254287, 47.176362124]
         ]
       },
       "properties": {
         "name": "Boulevard Nelson Mandela",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
-        "calculated_length": 2038.411
+        "calculated_length": 1731.372
       }
     },
     {
@@ -14605,7 +14212,7 @@
         "name": "Rue de la Neustrie",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -14663,7 +14270,7 @@
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "cycloscore E plutôt?",
         "calculated_length": 301.501
       }
     },
@@ -14704,7 +14311,7 @@
         "infrastructure": "magistrale",
         "quality": "satisfaisant",
         "cycloscore(optionnel)": "C",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "discontinuité à grande ouche, techniquement pas une voie verte car pas de panneaux mais présence de piétons, 3.2m largeur",
         "calculated_length": 974.439
       }
     },
@@ -14777,7 +14384,7 @@
         "name": "Rue du Lieutenant Marc de Monti de Rezé",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2008,
         "line": "G",
         "infrastructure": "magistrale",
         "quality": "non satisfaisant",
@@ -14801,7 +14408,7 @@
         "name": "Rue Eugène Pottier",
         "status": "terminé",
         "type": "bande cyclable",
-        "year": null,
+        "year": 2011,
         "line": "A",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
@@ -14854,7 +14461,7 @@
         "name": "Rue Aristide Briand",
         "status": "terminé",
         "type": "zone de rencontre",
-        "year": null,
+        "year": 2022,
         "line": "A",
         "infrastructure": "structurante",
         "quality": "non satisfaisant",
@@ -14944,9 +14551,9 @@
         "year": 2021,
         "line": "A",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
-        "commentaire sur les données": "",
+        "commentaire sur les données": "largeur 3m, enrobé le long de la rue de l'île Chupin fait en 2025",
         "calculated_length": 3466.908
       }
     },
@@ -14961,21 +14568,21 @@
           [-1.584706119, 47.193941329],
           [-1.585013189, 47.193851991],
           [-1.585588504, 47.193654712],
-          [-1.586235282, 47.193356281],
-          [-1.585050741, 47.192752043],
-          [-1.585386662, 47.192668683],
-          [-1.585701811, 47.19244222],
-          [-1.585674113, 47.192226289],
-          [-1.585682565, 47.192204955],
-          [-1.585823839, 47.192051517],
-          [-1.585858856, 47.191999824],
-          [-1.585820217, 47.191944848],
-          [-1.585149562, 47.19164292],
-          [-1.585228638, 47.191475391],
-          [-1.585233289, 47.191345792],
-          [-1.585093744, 47.191254124],
-          [-1.585107698, 47.191149813],
-          [-1.585172819, 47.191026535],
+          [-1.586247215, 47.193388716],
+          [-1.586474718, 47.193303434],
+          [-1.586839, 47.193170185],
+          [-1.587430352, 47.192886977],
+          [-1.587505584, 47.192799408],
+          [-1.587488324, 47.192712853],
+          [-1.587470561, 47.192613726],
+          [-1.587430003, 47.192543113],
+          [-1.586090693, 47.191558325],
+          [-1.585718357, 47.191275316],
+          [-1.5855548, 47.191159142],
+          [-1.5854799, 47.191102523],
+          [-1.58536422, 47.191054103],
+          [-1.585308892, 47.191018909],
+          [-1.585228468, 47.190995506],
           [-1.586879926, 47.189297458],
           [-1.587135836, 47.188942075],
           [-1.587320905, 47.188581398]
@@ -14985,13 +14592,13 @@
         "name": "Rue de la Californie",
         "status": "terminé",
         "type": "voie verte",
-        "year": null,
+        "year": 2013,
         "line": "A",
-        "infrastructure": "structurante",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "C",
-        "commentaire sur les données": "",
-        "calculated_length": 870.288
+        "infrastructure": "maillage",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "mauvais état et peu large, cycloscore D, A découper section le long du parking datée de 2025",
+        "calculated_length": 881.293
       }
     },
     {
@@ -15012,9 +14619,9 @@
         "name": "Quai Marcel boissard",
         "status": "terminé",
         "type": "zone de rencontre",
-        "year": null,
+        "year": 2013,
         "line": "A",
-        "infrastructure": "structurante",
+        "infrastructure": "maillage",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
@@ -15042,7 +14649,7 @@
         "type": "chaussidou",
         "year": 2025,
         "line": "A",
-        "infrastructure": "structurante",
+        "infrastructure": "maillage",
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
@@ -15138,7 +14745,7 @@
         "year": 2008,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "V93 vélidéale",
         "calculated_length": 2542.318
@@ -15206,7 +14813,7 @@
         "year": 0,
         "line": "",
         "infrastructure": "structurante",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "C",
         "commentaire sur les données": "V93 vélidéale",
         "calculated_length": 325.498
@@ -16051,12 +15658,12 @@
       "properties": {
         "name": "rue des Vesprée",
         "status": "terminé",
-        "type": "aucun",
-        "year": 0,
+        "type": "bidirectionnelle",
+        "year": 2026,
         "line": "",
         "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "D",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 398.653
       }
@@ -16116,7 +15723,7 @@
         "year": 2023,
         "line": "",
         "infrastructure": "magistrale",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "B",
         "commentaire sur les données": "",
         "calculated_length": 738.981
@@ -16310,9 +15917,9 @@
         "year": 2018,
         "line": "I",
         "infrastructure": "magistrale",
-        "quality": "non satisfaisant",
-        "cycloscore(optionnel)": "E",
-        "commentaire sur les données": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "présence potentielle de piétons vitesse excessive et largeur insuffisante",
         "calculated_length": 113.143
       }
     },
@@ -16344,7 +15951,7 @@
         "year": 2018,
         "line": "I",
         "infrastructure": "magistrale",
-        "quality": "satisfaisant",
+        "quality": "non satisfaisant",
         "cycloscore(optionnel)": "D",
         "commentaire sur les données": "",
         "calculated_length": 311.964
@@ -16468,12 +16075,12 @@
         "name": "Chemin du pré varades",
         "status": "terminé",
         "type": "voie verte",
-        "year": null,
+        "year": 0,
         "line": "A",
         "infrastructure": "",
-        "quality": "satisfaisant",
-        "cycloscore(optionnel)": "",
-        "commentaire sur les données": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "On manque un peu d'info sur ce tronçon noté par rapport à ce que je connais d'avant et après (LMU)",
         "calculated_length": 828.573
       }
     },
@@ -16513,8 +16120,8 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-1.505006334, 47.209933937],
-          [-1.504999877, 47.2098835],
+          [-1.504949811, 47.209997375],
+          [-1.504958099, 47.209910211],
           [-1.504967596, 47.209844027],
           [-1.504802962, 47.209822098],
           [-1.504431727, 47.209817712],
@@ -16538,7 +16145,7 @@
         "quality": "non satisfaisant",
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "",
-        "calculated_length": 182.521
+        "calculated_length": 188.972
       }
     },
     {
@@ -17426,6 +17033,2076 @@
         "cycloscore(optionnel)": "E",
         "commentaire sur les données": "bande supprimée pour travaux",
         "calculated_length": 546.73
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.480957744, 47.229565617],
+          [-1.480892783, 47.229599817],
+          [-1.480832201, 47.229635999],
+          [-1.480736583, 47.229691512],
+          [-1.480547751, 47.229806916],
+          [-1.480468192, 47.229858959],
+          [-1.480378413, 47.229908524],
+          [-1.480167246, 47.230027496],
+          [-1.480043162, 47.230101843],
+          [-1.479865785, 47.230212931],
+          [-1.479755569, 47.230292234],
+          [-1.479588156, 47.230417733],
+          [-1.479410789, 47.230554035],
+          [-1.479289647, 47.23064894],
+          [-1.479177971, 47.23072973],
+          [-1.479044286, 47.230835064],
+          [-1.478875678, 47.230963931],
+          [-1.478715261, 47.231074797],
+          [-1.478597017, 47.23114716],
+          [-1.478486801, 47.23121308],
+          [-1.478344683, 47.231279941],
+          [-1.478177535, 47.231344869],
+          [-1.478040313, 47.231391954],
+          [-1.47777956, 47.231484995],
+          [-1.477595285, 47.231560801],
+          [-1.477384343, 47.231651502],
+          [-1.477196958, 47.231727477],
+          [-1.477067765, 47.231783484],
+          [-1.476867332, 47.231868535],
+          [-1.476751277, 47.231915619],
+          [-1.476556858, 47.231998253],
+          [-1.476427664, 47.232052772],
+          [-1.476153566, 47.232167393],
+          [-1.47597377, 47.232250348],
+          [-1.475820489, 47.2323351],
+          [-1.475605181, 47.232452121],
+          [-1.475349699, 47.232600465],
+          [-1.475252621, 47.232662914],
+          [-1.475205907, 47.232722884]
+        ]
+      },
+      "properties": {
+        "name": "Promenade de Bellevue",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 563.892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.642622422, 47.148206235],
+          [-1.64334474, 47.148015193],
+          [-1.644307831, 47.147796857]
+        ]
+      },
+      "properties": {
+        "name": "M751A 2",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2016,
+        "line": "G",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "largeur 1,4 m",
+        "calculated_length": 135.731
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.62026145, 47.17635993],
+          [-1.623786054, 47.175092363]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard Nelson Mandela",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2025,
+        "line": "G",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "largeur 2 m",
+        "calculated_length": 302.072
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.510534701, 47.219521414],
+          [-1.510485421, 47.219522158],
+          [-1.510432855, 47.219528108],
+          [-1.510371529, 47.219531827],
+          [-1.510325535, 47.219541496],
+          [-1.510033141, 47.219627032],
+          [-1.50987216, 47.219677609],
+          [-1.50964722, 47.219739875],
+          [-1.509415057, 47.21980161],
+          [-1.509175228, 47.219867806],
+          [-1.508864218, 47.219952598],
+          [-1.508745936, 47.219982975],
+          [-1.508483452, 47.220091632],
+          [-1.508226703, 47.220201549],
+          [-1.507855573, 47.220310639],
+          [-1.50774971, 47.22034287],
+          [-1.507223046, 47.220432066],
+          [-1.506869461, 47.220473321],
+          [-1.506556739, 47.220500594],
+          [-1.506223023, 47.220523],
+          [-1.505929769, 47.220544487],
+          [-1.505487485, 47.220573471],
+          [-1.505139475, 47.220602396],
+          [-1.504793593, 47.220629782],
+          [-1.504470533, 47.220669939],
+          [-1.504275842, 47.220700517],
+          [-1.504087447, 47.220744318],
+          [-1.503856252, 47.220804648],
+          [-1.503683463, 47.220856713],
+          [-1.503451051, 47.220925307],
+          [-1.503300165, 47.220974893],
+          [-1.503051934, 47.221087287],
+          [-1.502780993, 47.22122888],
+          [-1.502642275, 47.221288383],
+          [-1.50257535, 47.221319787],
+          [-1.502426898, 47.221357802],
+          [-1.502215172, 47.22139995]
+        ]
+      },
+      "properties": {
+        "name": "Chemin de Halage de la Loire ouest",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 673.277
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.502214095, 47.221398401],
+          [-1.501794897, 47.221481779],
+          [-1.501588293, 47.221536686],
+          [-1.501282878, 47.221656668],
+          [-1.501037348, 47.221746147],
+          [-1.500779841, 47.221811222],
+          [-1.50049838, 47.221866129],
+          [-1.500163022, 47.221937304],
+          [-1.499606014, 47.222109792],
+          [-1.49925269, 47.222193169],
+          [-1.498262952, 47.222422806],
+          [-1.497735978, 47.222516191],
+          [-1.497340735, 47.22257313],
+          [-1.496990405, 47.222672775],
+          [-1.496658524, 47.222804704],
+          [-1.495802163, 47.223036528],
+          [-1.495415903, 47.223176843],
+          [-1.494930094, 47.223334296],
+          [-1.494468976, 47.223468509],
+          [-1.49404379, 47.223651527],
+          [-1.493428343, 47.223913649],
+          [-1.492967226, 47.224098698],
+          [-1.492311482, 47.224342718],
+          [-1.49167194, 47.224605839],
+          [-1.490758688, 47.224884426],
+          [-1.490188375, 47.225067138],
+          [-1.489936856, 47.225122042],
+          [-1.489850023, 47.225138309],
+          [-1.489733246, 47.225205414],
+          [-1.489478733, 47.225290819],
+          [-1.488834293, 47.22548102],
+          [-1.488135069, 47.225685899],
+          [-1.487922476, 47.225801806],
+          [-1.487584123, 47.225889243],
+          [-1.486976132, 47.226044547],
+          [-1.486263497, 47.226288558],
+          [-1.485951287, 47.226406804],
+          [-1.485612935, 47.22654101],
+          [-1.485109898, 47.226687415],
+          [-1.484934527, 47.226764212],
+          [-1.484700974, 47.226869949],
+          [-1.484245845, 47.227038721],
+          [-1.484042235, 47.227120056],
+          [-1.483299657, 47.227691435],
+          [-1.482606891, 47.228117836],
+          [-1.481422725, 47.228880693],
+          [-1.481236606, 47.229026244],
+          [-1.481122824, 47.229184842],
+          [-1.481095876, 47.229323107],
+          [-1.48109887, 47.229434939],
+          [-1.481103309, 47.229486615],
+          [-1.481056933, 47.229517208],
+          [-1.480999957, 47.229543301],
+          [-1.480956231, 47.229566696]
+        ]
+      },
+      "properties": {
+        "name": "Chemin de Halage de la Loire est",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "Zone urbaine ou pas ?",
+        "calculated_length": 1891.427
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.475204389, 47.232726756],
+          [-1.475089996, 47.232734371],
+          [-1.474975603, 47.2328288],
+          [-1.474971117, 47.232920183],
+          [-1.474926257, 47.233011565],
+          [-1.474865696, 47.233105994],
+          [-1.474787191, 47.233192807],
+          [-1.474726629, 47.233293327],
+          [-1.474623451, 47.233471522],
+          [-1.474521794, 47.233719447],
+          [-1.474499364, 47.233769706],
+          [-1.474479177, 47.233851949],
+          [-1.474510579, 47.233896117]
+        ]
+      },
+      "properties": {
+        "name": "Promenade de Bellevue sous periph",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 148.543
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.461025222, 47.245189736],
+          [-1.461689152, 47.244668972],
+          [-1.462552492, 47.243994272],
+          [-1.462832867, 47.243782613],
+          [-1.463856592, 47.243181613],
+          [-1.464329248, 47.242892063],
+          [-1.465076169, 47.242333208],
+          [-1.465928567, 47.241667403],
+          [-1.466085578, 47.241542534],
+          [-1.466585768, 47.241172493],
+          [-1.466771937, 47.241033918],
+          [-1.466903673, 47.24093409],
+          [-1.467029282, 47.240859472],
+          [-1.467145918, 47.240809219],
+          [-1.467253582, 47.240771149],
+          [-1.467323115, 47.240748307],
+          [-1.467359003, 47.240699576],
+          [-1.467446481, 47.240580796],
+          [-1.467485905, 47.240516753],
+          [-1.467921048, 47.240134522],
+          [-1.468276901, 47.239809383],
+          [-1.468600212, 47.23941733],
+          [-1.468850365, 47.23919192],
+          [-1.469240648, 47.238882778],
+          [-1.469595043, 47.238613229],
+          [-1.470399316, 47.238062271],
+          [-1.471205368, 47.237487],
+          [-1.471281059, 47.237432015],
+          [-1.471348349, 47.237343686],
+          [-1.471637697, 47.237127431],
+          [-1.472001063, 47.236862442],
+          [-1.472122186, 47.236835029],
+          [-1.472308355, 47.236682736],
+          [-1.472857359, 47.236191029],
+          [-1.473182102, 47.235872472],
+          [-1.473951453, 47.234928229],
+          [-1.474259035, 47.234328843],
+          [-1.474516612, 47.233892918]
+        ]
+      },
+      "properties": {
+        "name": "Promenade de Bellevue est \u0026 allée robert cheval ouest",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 1636.432
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.461025518, 47.2451938],
+          [-1.460403294, 47.245529408],
+          [-1.459789595, 47.245830295],
+          [-1.459380461, 47.246021242],
+          [-1.459026732, 47.246139861],
+          [-1.458327796, 47.246359738],
+          [-1.457400305, 47.246607133],
+          [-1.457097717, 47.246662101],
+          [-1.456790867, 47.246743108]
+        ]
+      },
+      "properties": {
+        "name": "VV allée robert cheval",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "",
+        "calculated_length": 367.066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.45677568, 47.246749676],
+          [-1.455536267, 47.247161241],
+          [-1.45505278, 47.247312321],
+          [-1.454776502, 47.247445167],
+          [-1.453852817, 47.2477847],
+          [-1.453434563, 47.24796964],
+          [-1.452970263, 47.248196257],
+          [-1.452478982, 47.248492342],
+          [-1.452095263, 47.24872156],
+          [-1.451305807, 47.249374125],
+          [-1.451087087, 47.249587711],
+          [-1.450803134, 47.249845577]
+        ]
+      },
+      "properties": {
+        "name": "Allée Robert cheval",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 577.816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.437787329, 47.260801695],
+          [-1.437903756, 47.260716828],
+          [-1.438084864, 47.260579283],
+          [-1.438559197, 47.260383209],
+          [-1.43862819, 47.260330532],
+          [-1.439024904, 47.259973499],
+          [-1.440298374, 47.258825172],
+          [-1.440419113, 47.258752008],
+          [-1.440513979, 47.258734448],
+          [-1.440664903, 47.258693476],
+          [-1.440811515, 47.258634945],
+          [-1.440971063, 47.258529587],
+          [-1.441195293, 47.258327652],
+          [-1.44245512, 47.257258098],
+          [-1.443281691, 47.256598555],
+          [-1.443971629, 47.255966384],
+          [-1.444333846, 47.255691271],
+          [-1.444825427, 47.255345913],
+          [-1.445082778, 47.255190643],
+          [-1.446014194, 47.254511627],
+          [-1.446779386, 47.25395655],
+          [-1.447141603, 47.253669719],
+          [-1.448208841, 47.252671478],
+          [-1.448473324, 47.252443238],
+          [-1.44868893, 47.252241279],
+          [-1.449312169, 47.251480453],
+          [-1.449557959, 47.251243367],
+          [-1.44969339, 47.251120321],
+          [-1.450115976, 47.250593458],
+          [-1.450448009, 47.250171964],
+          [-1.450805914, 47.249849987]
+        ]
+      },
+      "properties": {
+        "name": "Chemin de Halage ouest",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "",
+        "calculated_length": 1578.123
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.437798259, 47.260804451],
+          [-1.437702554, 47.260880227],
+          [-1.437548363, 47.260981261],
+          [-1.437388856, 47.261125596],
+          [-1.437202764, 47.261259106],
+          [-1.436431811, 47.261764274],
+          [-1.436187233, 47.261937473],
+          [-1.435597055, 47.262374077],
+          [-1.435150434, 47.26270243],
+          [-1.434718555, 47.263104814],
+          [-1.434213448, 47.26355945],
+          [-1.433506298, 47.264183666],
+          [-1.433011273, 47.264541247],
+          [-1.43239451, 47.264930924],
+          [-1.43210208, 47.265143802],
+          [-1.431527853, 47.265547907],
+          [-1.430942992, 47.265930361],
+          [-1.430156088, 47.266327244],
+          [-1.429507339, 47.266636714],
+          [-1.428704484, 47.267008336],
+          [-1.428279131, 47.267221205],
+          [-1.427917581, 47.267307796]
+        ]
+      },
+      "properties": {
+        "name": "Chemin de Halage est \u0026 Sauterelle ouest",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 1048.765
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.427920451, 47.267313944],
+          [-1.427726948, 47.267356761],
+          [-1.427390421, 47.267536594],
+          [-1.426889838, 47.267773516],
+          [-1.426170512, 47.268024709],
+          [-1.425401977, 47.268372788],
+          [-1.424379777, 47.268932255],
+          [-1.423049009, 47.269610682],
+          [-1.421555012, 47.270425406],
+          [-1.420856719, 47.270822157],
+          [-1.420293036, 47.271193216],
+          [-1.420086914, 47.271321659],
+          [-1.419157259, 47.271839623],
+          [-1.417386287, 47.272821477],
+          [-1.416179849, 47.273465945],
+          [-1.415767604, 47.273777048],
+          [-1.414715958, 47.274419228],
+          [-1.413845195, 47.274904425],
+          [-1.413020705, 47.275489511],
+          [-1.412657917, 47.275780705],
+          [-1.412127888, 47.276268744],
+          [-1.411563118, 47.276835072],
+          [-1.410917187, 47.277403462],
+          [-1.410719477, 47.277623216],
+          [-1.410622726, 47.277668879],
+          [-1.410517561, 47.277717396],
+          [-1.410281993, 47.277783036],
+          [-1.410117936, 47.277891486],
+          [-1.409827682, 47.278111238],
+          [-1.409541634, 47.278253933],
+          [-1.408977125, 47.278530259],
+          [-1.408371377, 47.278827063],
+          [-1.408127395, 47.279009711],
+          [-1.407896033, 47.279260851],
+          [-1.407100989, 47.280105585],
+          [-1.40620078, 47.281027357],
+          [-1.405780121, 47.281449712],
+          [-1.404783477, 47.282479962],
+          [-1.404257654, 47.283007891],
+          [-1.403986627, 47.283262684],
+          [-1.403679546, 47.283496681],
+          [-1.403372465, 47.283727825],
+          [-1.402838229, 47.284030307],
+          [-1.402375505, 47.284227205],
+          [-1.401866508, 47.284441223],
+          [-1.401274049, 47.284657732],
+          [-1.400613615, 47.284945941],
+          [-1.400243436, 47.285134274],
+          [-1.399822777, 47.285422481],
+          [-1.399423152, 47.285693565],
+          [-1.398522302, 47.286288805]
+        ]
+      },
+      "properties": {
+        "name": "Chemin de la Sauterelle est",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "VV uniquement fermée par des panneaux",
+        "calculated_length": 3102.551
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.398522102, 47.286291655],
+          [-1.39820981, 47.286497263],
+          [-1.397782703, 47.286779195],
+          [-1.397450751, 47.287062796],
+          [-1.396707707, 47.287675851],
+          [-1.396223194, 47.288082383],
+          [-1.39556946, 47.288621947],
+          [-1.394853024, 47.289226282],
+          [-1.394281253, 47.289699777],
+          [-1.393961418, 47.289957037],
+          [-1.39377051, 47.290103692]
+        ]
+      },
+      "properties": {
+        "name": "Route du Beau Soleil",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 556.168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.393770964, 47.290104234],
+          [-1.393724149, 47.290118645],
+          [-1.393624036, 47.290190703],
+          [-1.393264968, 47.290473273],
+          [-1.393187505, 47.290535327],
+          [-1.393138089, 47.290591945],
+          [-1.393045934, 47.290689329],
+          [-1.392957118, 47.29076633],
+          [-1.392807831, 47.290878481],
+          [-1.392599337, 47.290989648],
+          [-1.392396418, 47.29111972],
+          [-1.392220228, 47.291259607],
+          [-1.391929229, 47.291505382],
+          [-1.39146288, 47.291885792],
+          [-1.391266462, 47.292041025],
+          [-1.391115618, 47.292139926],
+          [-1.390993268, 47.292203587],
+          [-1.390740662, 47.292305436],
+          [-1.390392046, 47.292400926],
+          [-1.389814624, 47.292555259],
+          [-1.388864309, 47.292811034],
+          [-1.38783104, 47.293099053],
+          [-1.387518621, 47.293172533],
+          [-1.387291864, 47.293225508],
+          [-1.387249032, 47.293228925],
+          [-1.387193603, 47.293230634],
+          [-1.387111773, 47.293244011],
+          [-1.386900312, 47.29332506],
+          [-1.386607021, 47.293419485],
+          [-1.386204276, 47.293534803],
+          [-1.385517918, 47.293754027],
+          [-1.385214948, 47.293838972],
+          [-1.385256014, 47.293912872]
+        ]
+      },
+      "properties": {
+        "name": "Quai des Mariniers",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2008,
+        "line": "B",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 798.588
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.561667572, 47.201706169],
+          [-1.561223715, 47.20169577],
+          [-1.554884011, 47.201564002],
+          [-1.553777679, 47.201632854]
+        ]
+      },
+      "properties": {
+        "name": "Route chantier CHU",
+        "status": "reporté",
+        "type": "inconnu",
+        "year": null,
+        "line": "",
+        "infrastructure": "magistrale",
+        "quality": "",
+        "cycloscore(optionnel)": "",
+        "commentaire sur les données": "",
+        "calculated_length": 598.404
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.553773185, 47.201634665],
+          [-1.553705145, 47.201588437],
+          [-1.55356306, 47.201558525],
+          [-1.553118794, 47.201554446],
+          [-1.552774357, 47.201584838],
+          [-1.551977881, 47.201586198],
+          [-1.550895234, 47.201573961],
+          [-1.550282868, 47.20157804]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard Bénoni Goullin Ouest",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2014,
+        "line": "",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 267.32
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.550280644, 47.201578339],
+          [-1.548910843, 47.201578883]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard Bénoni Goullin Milieu",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2014,
+        "line": "G",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 103.789
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.551586592, 47.203864166],
+          [-1.551621313, 47.203832412],
+          [-1.551653363, 47.203704487],
+          [-1.551692681, 47.203558532],
+          [-1.551919697, 47.203399884],
+          [-1.552113508, 47.203213675],
+          [-1.552194744, 47.203105603]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard Gustave roch liaison Scorff",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2020,
+        "line": "G",
+        "infrastructure": "",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 98.845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.5545294, 47.201570293],
+          [-1.555270212, 47.201016635],
+          [-1.556628366, 47.199934468],
+          [-1.557243094, 47.199373263],
+          [-1.557329719, 47.199332541]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard Gustave Roch projet CHU",
+        "status": "reporté",
+        "type": "inconnu",
+        "year": null,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "",
+        "cycloscore(optionnel)": "",
+        "commentaire sur les données": "",
+        "calculated_length": 327.456
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.673957162, 47.178998578],
+          [-1.674329728, 47.179113685],
+          [-1.677411863, 47.179942452],
+          [-1.678762905, 47.180306085],
+          [-1.67897459, 47.180139182]
+        ]
+      },
+      "properties": {
+        "name": "Allée du 8 mai 1945",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "A",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 416.776
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.556470385, 47.181281966],
+          [-1.556104251, 47.181774594],
+          [-1.556029529, 47.181924413],
+          [-1.555564138, 47.182873856],
+          [-1.55534106, 47.183335775],
+          [-1.555101952, 47.183790296],
+          [-1.554941302, 47.184028981],
+          [-1.554758234, 47.184194029],
+          [-1.554460735, 47.184512372],
+          [-1.55414317, 47.184870395],
+          [-1.553704183, 47.185207635],
+          [-1.553608062, 47.18531271],
+          [-1.553567377, 47.185383899],
+          [-1.55348892, 47.185495621]
+        ]
+      },
+      "properties": {
+        "name": "Rue Victor Fortun",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2008,
+        "line": "E",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 524.869
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.553480482, 47.185499128],
+          [-1.553315831, 47.185575494],
+          [-1.553217941, 47.185625205],
+          [-1.553131476, 47.185687174],
+          [-1.553062303, 47.185772649],
+          [-1.552971121, 47.185904067],
+          [-1.552781809, 47.186184744],
+          [-1.552550626, 47.186524413],
+          [-1.552252167, 47.186928712],
+          [-1.551965105, 47.187337771],
+          [-1.551665573, 47.187778774],
+          [-1.551547666, 47.187960402],
+          [-1.551418978, 47.188156359],
+          [-1.551246001, 47.188590155],
+          [-1.551182809, 47.188681386]
+        ]
+      },
+      "properties": {
+        "name": "Rue de la Commune de 1871",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2008,
+        "line": "E,G",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 398.748
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.710741757, 47.210465131],
+          [-1.711546785, 47.210203894],
+          [-1.712066087, 47.209989496],
+          [-1.712427795, 47.209727192],
+          [-1.712669583, 47.209474761],
+          [-1.712826492, 47.209199626],
+          [-1.712929757, 47.208988264],
+          [-1.713021064, 47.208776639],
+          [-1.713330747, 47.208510873],
+          [-1.713533254, 47.208454387],
+          [-1.713731141, 47.208433384],
+          [-1.721292502, 47.208637834],
+          [-1.725086164, 47.208974623]
+        ]
+      },
+      "properties": {
+        "name": "Quai jean-pierre Fougerat",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2008,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "bidir faible largeur empruntée par les piétons",
+        "calculated_length": 1201.79
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.634278002, 47.194693827],
+          [-1.636227192, 47.194448071],
+          [-1.637306215, 47.194447777],
+          [-1.637742074, 47.194486051],
+          [-1.637903292, 47.194473481]
+        ]
+      },
+      "properties": {
+        "name": "Quai Emile Cormerais (campement)",
+        "status": "en cours",
+        "type": "bidirectionnelle",
+        "year": 2008,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "travaux non réalisés à cause du campement, piste bidir historique",
+        "calculated_length": 277.581
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.619368591, 47.194667105],
+          [-1.620146439, 47.194610214],
+          [-1.620730164, 47.194630037],
+          [-1.621591153, 47.194673779],
+          [-1.622004214, 47.194681069],
+          [-1.622524562, 47.194642795],
+          [-1.623980493, 47.194640941],
+          [-1.625850501, 47.194717521],
+          [-1.62784767, 47.194827873],
+          [-1.628591719, 47.19487244],
+          [-1.630498106, 47.195044428],
+          [-1.631241741, 47.19504194],
+          [-1.63197621, 47.194977438],
+          [-1.634278002, 47.194693827]
+        ]
+      },
+      "properties": {
+        "name": "M107 Cheviré Tougas",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2025,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "B en attendant de vérifier sur place la qualité des sorties d'usines",
+        "calculated_length": 1136.153
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.637903292, 47.194473481],
+          [-1.638055892, 47.194617278],
+          [-1.638177933, 47.194627302],
+          [-1.63823897, 47.194675023],
+          [-1.63848522, 47.194659112],
+          [-1.63849041, 47.194605431],
+          [-1.638548107, 47.194568087],
+          [-1.638955773, 47.194538906],
+          [-1.639126094, 47.194547108],
+          [-1.63931282, 47.194583666],
+          [-1.639674605, 47.194671044],
+          [-1.640094371, 47.194785867],
+          [-1.640528449, 47.194931833],
+          [-1.644129476, 47.196320285],
+          [-1.651283882, 47.199056932],
+          [-1.652215844, 47.199427825],
+          [-1.653216025, 47.19975678],
+          [-1.654026844, 47.199996924],
+          [-1.655005997, 47.200201877],
+          [-1.656893677, 47.200534947],
+          [-1.659311259, 47.20094517],
+          [-1.660019162, 47.201056093],
+          [-1.660714715, 47.201127127],
+          [-1.661491695, 47.201183658],
+          [-1.662266075, 47.201205629],
+          [-1.662542669, 47.201191526],
+          [-1.662756441, 47.201231963],
+          [-1.662911986, 47.201205695],
+          [-1.66426767, 47.201164618],
+          [-1.66568667, 47.201119876],
+          [-1.667104009, 47.201102998],
+          [-1.667231622, 47.201114409],
+          [-1.667336228, 47.201145389],
+          [-1.667403283, 47.201254731],
+          [-1.667470339, 47.201333092],
+          [-1.667663214, 47.201427619]
+        ]
+      },
+      "properties": {
+        "name": "M107 tougas - indre",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2025,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "",
+        "calculated_length": 2461.567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.749737712, 47.206866393],
+          [-1.749807449, 47.20677255],
+          [-1.749874803, 47.206707066],
+          [-1.751796025, 47.206039323],
+          [-1.751971496, 47.205707104]
+        ]
+      },
+      "properties": {
+        "name": "Rue du paradis Sud",
+        "status": "terminé",
+        "type": "voie bus",
+        "year": 2015,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "voie verte dans le sens montant, voie bus dans l'autre",
+        "calculated_length": 223.234
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.730194844, 47.209805558],
+          [-1.731276437, 47.210313623],
+          [-1.731667651, 47.21122031],
+          [-1.732041606, 47.211271116],
+          [-1.73412921, 47.211151313],
+          [-1.736930994, 47.211073151],
+          [-1.740434663, 47.211745342],
+          [-1.740729513, 47.211602906],
+          [-1.741338374, 47.211198419],
+          [-1.742258068, 47.210546478],
+          [-1.74348551, 47.210019879],
+          [-1.748554597, 47.209423837],
+          [-1.748796229, 47.209228425],
+          [-1.749681742, 47.206969538],
+          [-1.749737712, 47.206866393]
+        ]
+      },
+      "properties": {
+        "name": "Rue du paradis nord \u0026 Bd de l'ocean",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 1872.842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.70054734, 47.209573154],
+          [-1.70086033, 47.209601028],
+          [-1.700925532, 47.209591375],
+          [-1.701094511, 47.209547645],
+          [-1.70133591, 47.209527602],
+          [-1.702078882, 47.209642393],
+          [-1.702725294, 47.209709809],
+          [-1.703392379, 47.209757317],
+          [-1.704107971, 47.209771759],
+          [-1.704652176, 47.209756167],
+          [-1.705204995, 47.209720741],
+          [-1.705646218, 47.209669723],
+          [-1.706634612, 47.209546733],
+          [-1.706880034, 47.209520313],
+          [-1.707125121, 47.209514578],
+          [-1.707452686, 47.20953489],
+          [-1.707781257, 47.209599573],
+          [-1.708410751, 47.209756364],
+          [-1.709218921, 47.209997695],
+          [-1.710050405, 47.210251872],
+          [-1.710537226, 47.210381237],
+          [-1.710597576, 47.210432254],
+          [-1.710741757, 47.210465131]
+        ]
+      },
+      "properties": {
+        "name": "Route de la Navale",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2025,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "A",
+        "commentaire sur les données": "présence d'un trottoir pour les piétons",
+        "calculated_length": 800.016
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.675457179, 47.204451987],
+          [-1.676868799, 47.205041461],
+          [-1.678342819, 47.205554731],
+          [-1.682748204, 47.206854551],
+          [-1.683617384, 47.207160056],
+          [-1.68372989, 47.207337421],
+          [-1.68383986, 47.207379331],
+          [-1.684067848, 47.207403019],
+          [-1.68427706, 47.207351998],
+          [-1.684657934, 47.207432173],
+          [-1.687463527, 47.208253957],
+          [-1.688108595, 47.208415212],
+          [-1.688745623, 47.208556428],
+          [-1.689166505, 47.208635397],
+          [-1.689990166, 47.208765969],
+          [-1.690985838, 47.208866448],
+          [-1.694201236, 47.209106703],
+          [-1.697414523, 47.209336286],
+          [-1.699066155, 47.209436497],
+          [-1.700012238, 47.209466562],
+          [-1.700322037, 47.20948934],
+          [-1.700445416, 47.209538535],
+          [-1.70054734, 47.209573154]
+        ]
+      },
+      "properties": {
+        "name": "M107 forges à cité navale",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2025,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "présence de piétons sur la piste en petit nombre",
+        "calculated_length": 2021.991
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.667663214, 47.201427619],
+          [-1.667912903, 47.201433322],
+          [-1.668106022, 47.201365894],
+          [-1.668186488, 47.201336737],
+          [-1.668376925, 47.20135496],
+          [-1.668602231, 47.201400519],
+          [-1.669787767, 47.201932644],
+          [-1.671700182, 47.202783669],
+          [-1.675457179, 47.204451987]
+        ]
+      },
+      "properties": {
+        "name": "M107 rd pt M75 à rd pt forges",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2025,
+        "line": "B",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "A",
+        "commentaire sur les données": "",
+        "calculated_length": 695.014
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.505649671, 47.282978772],
+          [-1.505505369, 47.283292989],
+          [-1.505381813, 47.283474909],
+          [-1.505194091, 47.283664628],
+          [-1.504952733, 47.283828357],
+          [-1.502588961, 47.285003035],
+          [-1.501208, 47.285602833],
+          [-1.499704163, 47.286603882],
+          [-1.499344042, 47.286944315],
+          [-1.499079041, 47.287284809],
+          [-1.498865158, 47.287924024],
+          [-1.498815237, 47.288383489],
+          [-1.498983921, 47.288688028],
+          [-1.499095023, 47.28902585],
+          [-1.499133333, 47.289402648],
+          [-1.499036899, 47.290172007],
+          [-1.498522292, 47.291167056],
+          [-1.49773918, 47.291927574],
+          [-1.497396843, 47.29238513],
+          [-1.497278999, 47.292620306]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 6",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2008,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 1335.907
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.520191423, 47.257805356],
+          [-1.51629708, 47.262638294]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 1",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2008,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 612.841
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.513611747, 47.266492319],
+          [-1.509598, 47.272533],
+          [-1.509623292, 47.274960518]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 4",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2021,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 1006.958
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.509623292, 47.274960518],
+          [-1.509534654, 47.275136112],
+          [-1.509546218, 47.275444301],
+          [-1.509517285, 47.276728099],
+          [-1.5094247, 47.277203136],
+          [-1.50895904, 47.278712453],
+          [-1.508857617, 47.27904239],
+          [-1.50870138, 47.279380005],
+          [-1.508114044, 47.28020833],
+          [-1.507193981, 47.281511641],
+          [-1.507121649, 47.281599966],
+          [-1.506372289, 47.282614719],
+          [-1.506224732, 47.282777627],
+          [-1.506077174, 47.282968013],
+          [-1.505971796, 47.283012953],
+          [-1.505649671, 47.282978772]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 5",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2018,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 979.003
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.51565687, 47.263590501],
+          [-1.515417034, 47.263918935],
+          [-1.513611747, 47.266492319]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 3",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2026,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "Confirmer largeur ??",
+        "calculated_length": 357.822
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.516282482, 47.262634306],
+          [-1.515652942, 47.263611857]
+        ]
+      },
+      "properties": {
+        "name": "Route de Carquefou 2",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2016,
+        "line": "F",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 118.665
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.544730597, 47.194677459],
+          [-1.545046807, 47.194756794],
+          [-1.545175723, 47.194791504],
+          [-1.545268153, 47.194834477],
+          [-1.545341125, 47.194859269],
+          [-1.54542869, 47.194841088],
+          [-1.545535715, 47.194841088],
+          [-1.545615984, 47.194869186],
+          [-1.545659766, 47.19490059],
+          [-1.545740035, 47.194918771],
+          [-1.545844627, 47.194912159],
+          [-1.54589814, 47.194895631],
+          [-1.545924896, 47.194905548],
+          [-1.546034353, 47.195069177],
+          [-1.546284888, 47.195305529],
+          [-1.54655245, 47.195497254],
+          [-1.546676515, 47.195565028],
+          [-1.546805431, 47.195669154],
+          [-1.546856511, 47.195707168],
+          [-1.546973265, 47.195778238],
+          [-1.547107046, 47.19583278],
+          [-1.547216503, 47.195892281],
+          [-1.547301636, 47.195960905],
+          [-1.547360014, 47.196084863],
+          [-1.547722123, 47.196335901],
+          [-1.54802617, 47.196509442],
+          [-1.548325353, 47.196709427],
+          [-1.548376433, 47.196727607],
+          [-1.548449404, 47.19675901],
+          [-1.548785072, 47.196821815],
+          [-1.548838585, 47.196821815],
+          [-1.549254522, 47.196752399],
+          [-1.549419923, 47.196750746],
+          [-1.549475868, 47.196768926],
+          [-1.549512354, 47.196810245],
+          [-1.549526948, 47.196876356],
+          [-1.549524516, 47.196934202],
+          [-1.549517219, 47.196988743],
+          [-1.54953911, 47.197068075],
+          [-1.549565866, 47.197106088],
+          [-1.549650999, 47.197124268],
+          [-1.54978478, 47.197122616],
+          [-1.549862616, 47.197092866],
+          [-1.549911264, 47.197013534],
+          [-1.549920994, 47.196937508],
+          [-1.54993802, 47.196828426],
+          [-1.54994775, 47.196745788],
+          [-1.55009211, 47.196722893],
+          [-1.551982848, 47.196791507],
+          [-1.55210864, 47.196791507],
+          [-1.552245371, 47.19678779],
+          [-1.552300063, 47.196771067],
+          [-1.552305533, 47.196676303],
+          [-1.552477814, 47.196644715],
+          [-1.552926291, 47.196661438],
+          [-1.553090368, 47.19660941],
+          [-1.553459541, 47.19660941],
+          [-1.553669546, 47.196593136],
+          [-1.553669192, 47.196566925]
+        ]
+      },
+      "properties": {
+        "name": "VV haute Iles est",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2016,
+        "line": "A,C",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 863.952
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.553669192, 47.196569151],
+          [-1.554029527, 47.196572489],
+          [-1.554242453, 47.196584732],
+          [-1.554447188, 47.196605877],
+          [-1.554640459, 47.196619232],
+          [-1.554800972, 47.196622571]
+        ]
+      },
+      "properties": {
+        "name": "quai de l'échouage",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "A,C",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 86.08
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.554802582, 47.196623684],
+          [-1.554844349, 47.196704371],
+          [-1.554922558, 47.196750279],
+          [-1.555017146, 47.196773928],
+          [-1.555239898, 47.196848493],
+          [-1.555457737, 47.196928623],
+          [-1.555764022, 47.196918606],
+          [-1.555701783, 47.196711604],
+          [-1.555924535, 47.196690459],
+          [-1.555947466, 47.196624797]
+        ]
+      },
+      "properties": {
+        "name": "VV haute Iles ouest",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2016,
+        "line": "A,C",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 133.804
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.555960184, 47.196620855],
+          [-1.556215123, 47.196601272],
+          [-1.556206255, 47.196525956],
+          [-1.556166352, 47.196372311],
+          [-1.556141967, 47.196182514],
+          [-1.556212906, 47.196241261],
+          [-1.556319315, 47.196292476],
+          [-1.556527699, 47.196354235],
+          [-1.55684471, 47.196419007],
+          [-1.557199406, 47.19649583],
+          [-1.557489814, 47.196560602],
+          [-1.55775362, 47.196596753]
+        ]
+      },
+      "properties": {
+        "name": "rue felix Eboué",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "A,C",
+        "infrastructure": "maillage",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 198.743
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.562195858, 47.196337719],
+          [-1.562094677, 47.1963563],
+          [-1.561725504, 47.196369307],
+          [-1.561730973, 47.196776238],
+          [-1.561659873, 47.196815259],
+          [-1.561402819, 47.196835698],
+          [-1.560715107, 47.196850563],
+          [-1.559883784, 47.196844989],
+          [-1.558955555, 47.196855566],
+          [-1.558282839, 47.196797964],
+          [-1.558118762, 47.196770092],
+          [-1.5579875, 47.196764518],
+          [-1.5578453, 47.196766376],
+          [-1.557749589, 47.19673293],
+          [-1.55773865, 47.196679044],
+          [-1.557752323, 47.196595428]
+        ]
+      },
+      "properties": {
+        "name": "VV 2boué",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2016,
+        "line": "A,C",
+        "infrastructure": "",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 401.691
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.584459548, 47.170786655],
+          [-1.583846871, 47.170663203],
+          [-1.58366188, 47.170536289],
+          [-1.583403122, 47.170459141],
+          [-1.582563714, 47.170332844]
+        ]
+      },
+      "properties": {
+        "name": "Rue jean-baptiste clément",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2019,
+        "line": "E",
+        "infrastructure": "secondaire",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "",
+        "calculated_length": 154.908
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.584059017, 47.169778262],
+          [-1.584133692, 47.169900563],
+          [-1.583948701, 47.17039899],
+          [-1.583974158, 47.170449756],
+          [-1.584030165, 47.170483215],
+          [-1.584481611, 47.170587054],
+          [-1.584530829, 47.170622821],
+          [-1.584547801, 47.170685124],
+          [-1.584459548, 47.170786655]
+        ]
+      },
+      "properties": {
+        "name": "pont clément canuts",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2019,
+        "line": "E",
+        "infrastructure": "secondaire",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 145.237
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.582563714, 47.170332844],
+          [-1.582193988, 47.171243499],
+          [-1.582145472, 47.171295179],
+          [-1.582072494, 47.171306717],
+          [-1.577325938, 47.171230974],
+          [-1.576686881, 47.170501913],
+          [-1.576560199, 47.170126808],
+          [-1.576033766, 47.170017721]
+        ]
+      },
+      "properties": {
+        "name": "Rue du moulin cassé",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2019,
+        "line": "E",
+        "infrastructure": "secondaire",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 656.434
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.550408239, 47.20571283],
+          [-1.547818767, 47.205987933]
+        ]
+      },
+      "properties": {
+        "name": "Bd Babin-Chevaye Est",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2014,
+        "line": "G",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 198.557
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.513144259, 47.276140077],
+          [-1.514284741, 47.276510021],
+          [-1.515021476, 47.276775475],
+          [-1.515237917, 47.276863018],
+          [-1.515429385, 47.276984449]
+        ]
+      },
+      "properties": {
+        "name": "Bd Nicephore Nieps ouest carquefou",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2015,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 197.519
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.509626491, 47.274968974],
+          [-1.509790547, 47.274989587],
+          [-1.509957641, 47.275028751],
+          [-1.510695894, 47.275271981],
+          [-1.511139454, 47.275412147],
+          [-1.511336929, 47.27544925]
+        ]
+      },
+      "properties": {
+        "name": "Bd Nicephore Nieps est carquefou",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2018,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "",
+        "calculated_length": 140.559
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.511332167, 47.275454424],
+          [-1.511440143, 47.275534551],
+          [-1.511814686, 47.275681069],
+          [-1.513015923, 47.27608857],
+          [-1.51314077, 47.276136646]
+        ]
+      },
+      "properties": {
+        "name": "Bd Nicephore Nieps mid carquefou",
+        "status": "terminé",
+        "type": "monodirectionnelle",
+        "year": 2018,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "Pas assez large",
+        "calculated_length": 157.184
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.51542678, 47.276986047],
+          [-1.515141703, 47.277802392],
+          [-1.514889946, 47.278417782],
+          [-1.514730172, 47.278924792],
+          [-1.514496926, 47.279613009],
+          [-1.514376783, 47.27993171],
+          [-1.514213881, 47.280202974],
+          [-1.514162049, 47.280446608]
+        ]
+      },
+      "properties": {
+        "name": "Rue Emile Borel",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2015,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 397.004
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.514166438, 47.280451153],
+          [-1.51397394, 47.280578345],
+          [-1.513874184, 47.280664177],
+          [-1.513959342, 47.280736804],
+          [-1.513849854, 47.280789623],
+          [-1.513643043, 47.280943129],
+          [-1.513317012, 47.28122043],
+          [-1.512873381, 47.281636326],
+          [-1.5127055, 47.281794781],
+          [-1.512513287, 47.282004404],
+          [-1.512225067, 47.282327187],
+          [-1.512047453, 47.282523603],
+          [-1.511964729, 47.282644094],
+          [-1.511954996, 47.282696911],
+          [-1.511972028, 47.28278274],
+          [-1.51198739, 47.282840666],
+          [-1.511958194, 47.282956204],
+          [-1.511902233, 47.283010672],
+          [-1.511763548, 47.283076694],
+          [-1.511525107, 47.283101452],
+          [-1.51145781, 47.283151598],
+          [-1.511343456, 47.283300146],
+          [-1.511131779, 47.283555977],
+          [-1.510671942, 47.284107365],
+          [-1.510552722, 47.284293872],
+          [-1.510533258, 47.284351639],
+          [-1.510557588, 47.284424261],
+          [-1.510601383, 47.284510087],
+          [-1.51060625, 47.284594262],
+          [-1.510547856, 47.284680087],
+          [-1.510477297, 47.284736204],
+          [-1.510358077, 47.284774165],
+          [-1.510270486, 47.284808825],
+          [-1.510234217, 47.284841309],
+          [-1.510142302, 47.285086691],
+          [-1.510023701, 47.285384366],
+          [-1.509913995, 47.285686063],
+          [-1.50997913, 47.285794258],
+          [-1.510075445, 47.28596576],
+          [-1.510103537, 47.286066483],
+          [-1.51004334, 47.286150873],
+          [-1.509999196, 47.286205318],
+          [-1.509967091, 47.286251596],
+          [-1.509698213, 47.286374097],
+          [-1.509562147, 47.286469701],
+          [-1.509377544, 47.286657534],
+          [-1.509196954, 47.286755534],
+          [-1.508964193, 47.286741923],
+          [-1.50877959, 47.286780034],
+          [-1.508683275, 47.286831756],
+          [-1.508627092, 47.2867882]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard des Europeens Sud",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2008,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "D",
+        "commentaire sur les données": "voie verte non goudronée non indiquée",
+        "calculated_length": 899.737
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.508687311, 47.286838407],
+          [-1.508465777, 47.286997625],
+          [-1.508217869, 47.287135375],
+          [-1.507761612, 47.28733216],
+          [-1.507194589, 47.287598713],
+          [-1.506561632, 47.287870632],
+          [-1.505485606, 47.288366164],
+          [-1.504849503, 47.288722898],
+          [-1.504337863, 47.289018067],
+          [-1.503857871, 47.289327545],
+          [-1.503240595, 47.289718391],
+          [-1.502860821, 47.289983143],
+          [-1.502473135, 47.290276516],
+          [-1.50201925, 47.290638247],
+          [-1.501826725, 47.290808187],
+          [-1.501544532, 47.291090822],
+          [-1.501394205, 47.291217828],
+          [-1.501351024, 47.291375859],
+          [-1.501414457, 47.291507622],
+          [-1.50133913, 47.291529135],
+          [-1.501041788, 47.291445774]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard des Europeens Nord",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2025,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "B",
+        "commentaire sur les données": "",
+        "calculated_length": 805.037
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.5010329, 47.291445761],
+          [-1.501000204, 47.291609868],
+          [-1.50095443, 47.291955821],
+          [-1.500764794, 47.293002535],
+          [-1.500256514, 47.295868002],
+          [-1.49989908, 47.297487346],
+          [-1.499633669, 47.298154008],
+          [-1.499515709, 47.298340671],
+          [-1.499309278, 47.298700664],
+          [-1.499161827, 47.299027321]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard des Europeens Nord Nord",
+        "status": "terminé",
+        "type": "bande cyclable",
+        "year": 2008,
+        "line": "",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 857.543
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.548113519, 47.191653653],
+          [-1.548356047, 47.191670958],
+          [-1.548504393, 47.191650906],
+          [-1.548653952, 47.191620691],
+          [-1.548816849, 47.191571248],
+          [-1.5489023, 47.1915514],
+          [-1.5489464, 47.1915455]
+        ]
+      },
+      "properties": {
+        "name": "Avenue de la Libération est",
+        "status": "terminé",
+        "type": "Aucun",
+        "year": 0,
+        "line": null,
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 65.523
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.5489464, 47.1915455],
+          [-1.5490075, 47.1915231],
+          [-1.549148, 47.1914744],
+          [-1.5492614, 47.191424],
+          [-1.5493757, 47.1913673],
+          [-1.5494997, 47.191296],
+          [-1.5496325, 47.1912071],
+          [-1.5497224, 47.1911314],
+          [-1.5500205, 47.1908892],
+          [-1.550158, 47.1907502],
+          [-1.5501726, 47.1907354],
+          [-1.5501931, 47.1907122],
+          [-1.5502863, 47.1906069],
+          [-1.5503593, 47.190517],
+          [-1.5503748, 47.1904979],
+          [-1.5503882, 47.1904818],
+          [-1.5505162, 47.1903354],
+          [-1.5507709, 47.1899697],
+          [-1.5509697, 47.1894362],
+          [-1.5510011, 47.1893331],
+          [-1.5510324, 47.1892526],
+          [-1.5510744, 47.1891183],
+          [-1.5511128, 47.1890153],
+          [-1.5511555, 47.1888541],
+          [-1.5511692, 47.1887775],
+          [-1.551183918, 47.188679315]
+        ]
+      },
+      "properties": {
+        "name": "Avenue de la Libération",
+        "status": "terminé",
+        "type": "Aucun",
+        "year": 0,
+        "line": "G",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 374.721
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.56384993, 47.203613389],
+          [-1.554405949, 47.20454688]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard de l'estuaire est",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": "G",
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 723.019
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.571326942, 47.20284832],
+          [-1.565223497, 47.203466924],
+          [-1.564172904, 47.203582486],
+          [-1.56384993, 47.203613389]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard de l'estuaire",
+        "status": "terminé",
+        "type": "aucun",
+        "year": 0,
+        "line": null,
+        "infrastructure": "structurante",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 572.868
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.561973355, 47.201630167],
+          [-1.562096384, 47.201644614],
+          [-1.562574827, 47.20164255],
+          [-1.562675072, 47.201648742],
+          [-1.562928723, 47.20171685],
+          [-1.563062383, 47.201765353],
+          [-1.563130732, 47.201834493],
+          [-1.563241115, 47.202006909],
+          [-1.563915004, 47.203509317],
+          [-1.563851033, 47.203612638]
+        ]
+      },
+      "properties": {
+        "name": "Rue Simone Veil sud",
+        "status": "terminé",
+        "type": "bidirectionnelle",
+        "year": 2024,
+        "line": "C,G",
+        "infrastructure": "magistrale",
+        "quality": "satisfaisant",
+        "cycloscore(optionnel)": "C",
+        "commentaire sur les données": "",
+        "calculated_length": 302.777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-1.563851033, 47.203612638],
+          [-1.563827448, 47.203664537],
+          [-1.564071251, 47.204246055],
+          [-1.564171096, 47.204331375]
+        ]
+      },
+      "properties": {
+        "name": "Rue Simone Veil",
+        "status": "terminé",
+        "type": "voie verte",
+        "year": 2024,
+        "line": "C",
+        "infrastructure": "magistrale",
+        "quality": "non satisfaisant",
+        "cycloscore(optionnel)": "E",
+        "commentaire sur les données": "",
+        "calculated_length": 85.41
       }
     }
   ]
