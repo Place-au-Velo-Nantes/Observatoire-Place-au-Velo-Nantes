@@ -1,6 +1,6 @@
 {
   "name": "Pont de Pornic vers Nord",
-  "description": "Comptage des vélos allant vers le nord (île de Nantes) sur la piste qui longe la ligne de chemin de fer.",
+  "description": "Comptage des vélos allant vers le nord (île de Nantes) sur la piste qui longe la ligne de chemin de fer. (pas de données depuis 01/2026)",
   "idPdc": 672,
   "neighbor": 673,
   "coordinates": [
